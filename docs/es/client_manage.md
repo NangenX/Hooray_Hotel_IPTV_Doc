@@ -65,7 +65,7 @@ En la página Estado de Cliente, el administrador puede operar el check-in y che
 
 ![Estado de Cliente - Estado de Check-In](_images/client/client_9.png)
 
-<font color="red">**Check-In**</font>: Haga clic en el botón `Check-In`, el administrador necesita rellenar el nombre del cliente que realiza check-in y el mensaje de bienvenida que se muestra en la pantalla grande.
+<font color="red">**Check-In**</font>: Haga clic en el botón `Check-In`, el administrador necesita rellenar el nombre del cliente que realiza check-in y el mensaje de bienvenida que se muestra en la pantalla grande. La lista de mensajes disponibles se configura en `Custom Setting` → `Welcome Words`.
 
 ## Gestión de dispositivos
 

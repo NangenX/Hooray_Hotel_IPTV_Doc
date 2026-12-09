@@ -65,7 +65,7 @@
 
 ![Client Status Check-In Status](/_images/client/client_9.png)
 
-<font color="red">**Check-In**</font>: заселение; укажите имя гостя и приветствие на экране.
+<font color="red">**Check-In**</font>: заселение; укажите имя гостя и приветствие на экране. Список доступных приветствий настраивается в `Custom Setting` → `Welcome Words`.
 
 ## Управление устройствами
 

@@ -65,7 +65,7 @@
 
 ![Client Status Check-In Status](_images/client/client_9.png)
 
-<font color="red">**Check-In**</font> انقر على زر `Check-In`، يحتاج المسؤول إلى ملء اسم عميل تسجيل الدخول ورسالة الترحيب المعروضة على الشاشة الكبيرة.
+<font color="red">**Check-In**</font> انقر على زر `Check-In`، يحتاج المسؤول إلى ملء اسم عميل تسجيل الدخول ورسالة الترحيب المعروضة على الشاشة الكبيرة. تُضبط قائمة الرسائل المتاحة في `Custom Setting` → `Welcome Words`.
 
 ## إدارة الأجهزة
 

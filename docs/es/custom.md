@@ -4,7 +4,7 @@
 
 ![Configuración Personalizada](_images/custom/custom_1.png)
 
-En `Custom Menu`, los administradores controlan si mostrar el mensaje de bienvenida en la página de inicio, así como la configuración de pedidos de comida en línea y la configuración de información sobre lugares turísticos cercanos.
+En `Custom Menu`, los administradores configuran los mensajes de bienvenida, los pedidos de comida en línea y la información sobre lugares turísticos cercanos.
 
 ## Palabras de Bienvenida
 
@@ -12,17 +12,59 @@ En `Custom Menu`, los administradores controlan si mostrar el mensaje de bienven
 
 ![Palabra de Bienvenida](_images/custom/custom_2.png)
 
-En `Welcome Words`, el administrador configura el mensaje de bienvenida que se muestra en la página del terminal. Cuando el administrador realiza el check-in del dispositivo terminal, el dispositivo terminal mostrará automáticamente la información de texto correspondiente en la página de inicio.
+`Welcome Words` es el mensaje de bienvenida que se muestra en la TV después del check-in del huésped, por ejemplo `Dear Mr. Smith, welcome to Ocean View Hotel`. El mensaje se redacta una sola vez como plantilla y se copia a la habitación en el momento del check-in. No es un ajuste permanente: el check-out lo borra automáticamente.
 
-Presione el botón `Add` para crear nuevas palabras de bienvenida
+> **Nota**
+> `Welcome Words` es el texto de la pantalla de bienvenida. `Welcome Background`, en `System`, es la imagen de fondo de ese texto. Se configuran en páginas distintas y no dependen entre sí.
+
+### Cuándo se muestra el mensaje
+
+El mensaje solo aparece en la TV cuando se cumplen las tres condiciones siguientes:
+
+1. Existe una plantilla y la habitación está seleccionada en ella.
+2. La plantilla de TV incluye un componente `Welcome Words` en la página de inicio.
+3. La habitación tiene el check-in realizado.
+
+### Paso 1 - Crear la plantilla
+
+Pulse `Add`.
 
 ![Palabra de Bienvenida - Agregar](_images/custom/custom_3.png)
 
-<font color="red">**ID**</font>: En `ID`, los ID se administran y generan automáticamente por el sistema. No es necesario completarlos.
+<font color="red">**ID**</font>: El número de orden de esta plantilla. **No** lo genera el sistema y debe introducirse manualmente: `1`, `2`, `3`, etc. La lista se ordena por este número y el check-in automático del PMS siempre usa la plantilla con el ID más pequeño. Si se deja vacío, el registro se guarda con un orden no válido (`-1`) y queda en primer lugar, por lo que puede aplicarse por error en todos los check-in automáticos.
 
-<font color="red">**Clients**</font>: En `Clients`, el administrador selecciona el dispositivo en el que se muestra el mensaje de bienvenida. El dispositivo seleccionado mostrará la información del mensaje de bienvenida cuando realice check-in.
+<font color="red">**Clients**</font>: Las habitaciones que pueden usar este mensaje. Una habitación no seleccionada aquí no encontrará esta plantilla en su lista de check-in.
 
-<font color="red">**Welcome Words**</font>: En "Welcome Words", el administrador debe ingresar la información del mensaje de bienvenida. El mensaje de bienvenida se mostrará en la página de inicio del dispositivo terminal al realizar el check-in.
+<font color="red">**Welcome Words**</font>: El texto del mensaje. Use `%s%` una sola vez, donde debe aparecer el nombre del huésped: por ejemplo `Dear %s%, welcome to our hotel`. La página de check-in solo sustituye la primera aparición. El campo en inglés se rellena automáticamente con el mismo texto; no hay un mensaje en inglés independiente que mantener.
+
+### Paso 2 - Colocar el componente en la plantilla de TV
+
+Abra `Template Setting`, edite la plantilla de la página de inicio y arrastre el componente `Welcome Words` a la posición donde debe aparecer el mensaje.
+
+<!-- 📷 Captura pendiente: componente Welcome Words en el editor de plantillas -->
+
+Sin este componente el mensaje no se muestra en la TV, aunque la plantilla y la habitación estén bien configuradas.
+
+### Paso 3 - Realizar el check-in
+
+Abra `Client Manage`, pulse `Check-In` en la habitación, introduzca el nombre del huésped y elija un mensaje en la lista desplegable. La lista solo contiene las plantillas cuyo campo `Clients` incluye esta habitación.
+
+El nombre del huésped se inserta en `%s%` en cuanto se escribe, y al modificar el nombre se vuelve a aplicar la plantilla seleccionada (se sobrescriben los cambios manuales del texto).
+
+Si la habitación no tiene ninguna plantilla seleccionada, la lista está vacía; el administrador puede escribir el mensaje directamente en el cuadro de texto.
+
+### Paso 4 - Realizar el check-out
+
+El check-out borra el mensaje de la habitación. La plantilla permanece en la lista y puede usarla el siguiente huésped.
+
+### Check-in automático desde el PMS
+
+Cuando el check-in procede del PMS o de la interfaz middleware y no del panel de administración, la selección de `Clients` se ignora: el sistema aplica siempre la plantilla con el `ID` más pequeño, sin importar a qué habitación esté asociada. Mantenga al menos un mensaje correcto para cualquier habitación (por ejemplo `Dear %s%, welcome to our hotel`) y asígnele el ID más pequeño.
+
+### Permisos
+
+El menú se controla con cuatro etiquetas de permiso: `welcome_word` (ver), `welcome_word_add`, `welcome_word_edit` y `welcome_word_delete`. Consulte `Authority Setting` para asignarlas a los roles.
+
 
 ## Tipo de Comida
 

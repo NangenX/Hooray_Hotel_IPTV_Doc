@@ -64,7 +64,7 @@ Permet d'enregistrer les arrivées/départs. Pour un appareil non check-in, on v
 
 ![Client Status Check-In Status](_images/client/client_9.png)
 
-<font color="red">**Check-In**</font> : enregistrer l'invité (nom et message de bienvenue affiché sur l'écran).
+<font color="red">**Check-In**</font> : enregistrer l'invité (nom et message de bienvenue affiché sur l'écran). La liste des messages disponibles se configure dans `Custom Setting` → `Welcome Words`.
 
 ## Gestion des appareils
 
