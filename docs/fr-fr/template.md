@@ -20,8 +20,6 @@ Dans `Liste des modèles`, les administrateurs peuvent consulter, créer, modifi
 
 Appuyez sur le bouton `Ajouter` pour créer un nouveau modèle.
 
-![Modèle - Ajouter](_images/template/template_3.png ':size=80%')
-
 <!-- 📷 Capture à compléter : ajout/modification d'un modèle -->
 
 1. <font color="red">**ID**</font> : L'`ID` est généré automatiquement par le système. Il n'est pas nécessaire de le remplir.
@@ -34,7 +32,7 @@ Appuyez sur le bouton `Ajouter` pour créer un nouveau modèle.
 
 ### Éditeur de modèles
 
-![Éditeur de modèles](_images/template/template_4.png ':size=80%')
+![Éditeur de modèles](_images/template/template_4.png)
 
 <!-- 📷 Capture à compléter : interface de l'éditeur de modèles -->
 

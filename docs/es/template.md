@@ -20,8 +20,6 @@ En `Lista de plantillas`, los administradores pueden ver, crear, editar y elimin
 
 Pulse el botón `Añadir` para crear una nueva plantilla.
 
-![Plantilla - Añadir](_images/template/template_3.png ':size=80%')
-
 <!-- 📷 Captura pendiente: añadir/editar plantilla -->
 
 1. <font color="red">**ID**</font>: El `ID` lo genera automáticamente el sistema. No es necesario rellenarlo.
@@ -34,7 +32,7 @@ Pulse el botón `Añadir` para crear una nueva plantilla.
 
 ### Editor de plantillas
 
-![Editor de plantillas](_images/template/template_4.png ':size=80%')
+![Editor de plantillas](_images/template/template_4.png)
 
 <!-- 📷 Captura pendiente: interfaz del editor de plantillas -->
 
