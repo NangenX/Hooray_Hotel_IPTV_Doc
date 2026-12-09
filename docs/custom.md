@@ -22,7 +22,7 @@ In `Custom Menu`, administrators configure the welcome words, the online meal or
 The greeting shows on the TV only when all three conditions are met:
 
 1. A template exists and the room is selected in it.
-2. The TV template has a `Welcome Words` component on the home page.
+2. The TV template is enabled and has a `Welcome Words` component on the home page.
 3. The room is checked in.
 
 ### Step 1 - Create the template
@@ -39,11 +39,14 @@ Press `Add`.
 
 ### Step 2 - Place the component in the TV template
 
-Open `Template Setting`, edit the home page template and drag the `Welcome Words` component to the position where the greeting should appear.
+> **Note - enabled templates only**
+> This step applies only to a template that is enabled. In `Template List`, the enabled template is the one you have pressed `Apply` on, and the server sends only that template to the TV. If no template is enabled, the TV uses its built-in welcome screen and shows the greeting automatically - skip this step.
+
+For an enabled template, open `Template Setting`, edit it and drag the `Welcome Words` component to the position where the greeting should appear.
 
 <!-- 📷 截图待补充：模板编辑器中拖入 Welcome Words 组件 -->
 
-Without this component the greeting is not displayed on the TV, even when the template and the room are configured correctly.
+In an enabled template, without this component the greeting is not displayed on the TV, even when the template and the room are configured correctly.
 
 ### Step 3 - Check in the room
 

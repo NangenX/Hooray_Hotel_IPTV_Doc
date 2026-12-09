@@ -22,7 +22,7 @@ En `Custom Menu`, los administradores configuran los mensajes de bienvenida, los
 El mensaje solo aparece en la TV cuando se cumplen las tres condiciones siguientes:
 
 1. Existe una plantilla y la habitación está seleccionada en ella.
-2. La plantilla de TV incluye un componente `Welcome Words` en la página de inicio.
+2. La plantilla de TV está habilitada e incluye un componente `Welcome Words` en la página de inicio.
 3. La habitación tiene el check-in realizado.
 
 ### Paso 1 - Crear la plantilla
@@ -39,11 +39,14 @@ Pulse `Add`.
 
 ### Paso 2 - Colocar el componente en la plantilla de TV
 
-Abra `Template Setting`, edite la plantilla de la página de inicio y arrastre el componente `Welcome Words` a la posición donde debe aparecer el mensaje.
+> **Nota: solo plantillas habilitadas**
+> Este paso solo se aplica a una plantilla habilitada. En `Template List`, la plantilla habilitada es aquella sobre la que ha pulsado `Apply`, y el servidor solo envía esa plantilla a la TV. Si no hay ninguna plantilla habilitada, la TV usa su pantalla de bienvenida integrada y muestra el mensaje automáticamente: puede omitir este paso.
+
+Para una plantilla habilitada, abra `Template Setting`, edítela y arrastre el componente `Welcome Words` a la posición donde debe aparecer el mensaje.
 
 <!-- 📷 Captura pendiente: componente Welcome Words en el editor de plantillas -->
 
-Sin este componente el mensaje no se muestra en la TV, aunque la plantilla y la habitación estén bien configuradas.
+En una plantilla habilitada, sin este componente el mensaje no se muestra en la TV, aunque la plantilla y la habitación estén bien configuradas.
 
 ### Paso 3 - Realizar el check-in
 

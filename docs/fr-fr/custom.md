@@ -22,7 +22,7 @@ Dans le menu `Custom`, l'administrateur configure les messages de bienvenue, la 
 Le message n'apparaît sur la TV que si les trois conditions suivantes sont réunies :
 
 1. Un modèle existe et la chambre y est sélectionnée.
-2. Le modèle TV contient un composant `Welcome Words` sur la page d'accueil.
+2. Le modèle TV est activé et contient un composant `Welcome Words` sur la page d'accueil.
 3. La chambre est enregistrée en check-in.
 
 ### Étape 1 - Créer le modèle
@@ -39,11 +39,14 @@ Cliquez sur `Add`.
 
 ### Étape 2 - Placer le composant dans le modèle TV
 
-Ouvrez `Template Setting`, éditez le modèle de la page d'accueil et glissez le composant `Welcome Words` à l'emplacement souhaité.
+> **Remarque : modèles activés uniquement**
+> Cette étape ne concerne que les modèles activés. Dans `Template List`, le modèle activé est celui sur lequel vous avez cliqué sur `Apply`, et le serveur n'envoie que ce modèle à la TV. Si aucun modèle n'est activé, la TV utilise son écran de bienvenue intégré et affiche le message automatiquement : cette étape peut être ignorée.
+
+Pour un modèle activé, ouvrez `Template Setting`, éditez-le et glissez le composant `Welcome Words` à l'emplacement souhaité.
 
 <!-- 📷 Capture à ajouter : composant Welcome Words dans l'éditeur de modèle -->
 
-Sans ce composant, le message ne s'affiche pas sur la TV, même si le modèle et la chambre sont correctement configurés.
+Sur un modèle activé, sans ce composant le message ne s'affiche pas sur la TV, même si le modèle et la chambre sont correctement configurés.
 
 ### Étape 3 - Effectuer le check-in
 
