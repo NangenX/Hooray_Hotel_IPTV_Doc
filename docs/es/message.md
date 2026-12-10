@@ -2,7 +2,7 @@
 
 >Introducción
 
-![Push Message - Rolling Subtitle](_images/17.png ':size=40%') ![Push Message - Email Reminder](_images/17-1.png ':size=40%')
+![Push Message - Rolling Subtitle](_images/message/17.png ':size=40%') ![Push Message - Email Reminder](_images/message/17-1.png ':size=40%')
 
 El servidor IPTV ofrece dos métodos de envío de mensajes:
 
@@ -17,9 +17,9 @@ En el sistema IPTV se puede enviar un mensaje en forma de correo electrónico, q
 
 Presione el botón `Add` para crear el `Email Message`.
 
-![Push Message - Email List](_images/17-4.png ':size=40%') ![Push Message - Email Detail](_images/17-5.png ':size=40%')
+![Push Message - Email List](_images/message/17-4.png ':size=40%') ![Push Message - Email Detail](_images/message/17-5.png ':size=40%')
 
-![Push Message-Email-1 ](_images/17-6.png)
+![Push Message-Email-1 ](_images/message/17-6.png)
 
 - <font color="red">**Client**</font>: En `Client`, seleccione un grupo o especifique un suscriptor al que enviar el correo.
 
@@ -31,13 +31,13 @@ Presione el botón `Add` para crear el `Email Message`.
 
 >Introducción
 
-![Push Message-Rolling Subtitle](_images/17-3.png)
+![Push Message-Rolling Subtitle](_images/message/17-3.png)
 
 En el sistema IPTV, el administrador puede enviar distintos subtítulos rodantes para diferentes grupos de suscriptores; los subtítulos rodantes permiten configurar color de fuente y color de fondo.
 
 Presione el botón `Add` para crear los `Rolling Subtitles`.
 
-![Push Message-Rolling Subtitle-Add](_images/17-7.png)
+![Push Message-Rolling Subtitle-Add](_images/message/17-7.png)
 
 - <font color="red">**Content**</font>: Ingrese el texto que desea enviar en `Content`.
 

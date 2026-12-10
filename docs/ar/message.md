@@ -2,7 +2,7 @@
 
 >مقدمة
 
-![Push Message - Rolling Subtitle](_images/17.png ':size=40%') ![Push Message - Email Reminder](_images/17-1.png ':size=40%')
+![Push Message - Rolling Subtitle](_images/message/17.png ':size=40%') ![Push Message - Email Reminder](_images/message/17-1.png ':size=40%')
 
 يحتوي خادم IPTV على نوعين من طرق دفع الرسائل، الأول هو `Rolling Subtitles`، حيث تتدحرج الترجمات المتحركة من اليمين إلى اليسار في أعلى الشاشة. والثاني هو نموذج `Email`، بعد إرسال الرسالة، يظهر البريد الإلكتروني كرسالة تذكير، يحتاج المستخدمون إلى النقر لعرض تفاصيله.
 
@@ -14,9 +14,9 @@
 
 اضغط على زر `Add` لإنشاء `Email Message`
 
-![Push Message - Email List](_images/17-4.png ':size=40%') ![Push Message - Email Detail](_images/17-5.png ':size=40%')
+![Push Message - Email List](_images/message/17-4.png ':size=40%') ![Push Message - Email Detail](_images/message/17-5.png ':size=40%')
 
-![Push Message-Email-1 ](_images/17-6.png)
+![Push Message-Email-1 ](_images/message/17-6.png)
 
 <font color="red">**Client**</font>: في `Client`، حدد مجموعة أو حدد مشتركًا لإرسال رسالة بريد إلكتروني.
 
@@ -28,13 +28,13 @@
 
 >مقدمة
 
-![Push Message-Rolling Subtitle](_images/17-3.png)
+![Push Message-Rolling Subtitle](_images/message/17-3.png)
 
 في نظام IPTV، يمكن للمسؤول إرسال محتويات مختلفة من الترجمات المتحركة لمجموعات المشتركين المختلفة، ويمكن تعيين الترجمات المتحركة بلون الخط ولون الخلفية.
 
 اضغط على زر `Add` لإنشاء `Rolling Subtitles`
 
-![Push Message-Rolling Subtitle-Add](_images/17-7.png)
+![Push Message-Rolling Subtitle-Add](_images/message/17-7.png)
 
 <font color="red">**Content**</font>: أدخل المحتوى المراد إرساله في `Content`
 
