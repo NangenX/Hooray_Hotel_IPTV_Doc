@@ -2,10 +2,6 @@
 
   - [Démarrage rapide](/fr-fr/quickstart.md)
 
-- Libre-service invité
-
-  - [H5 invité](/fr-fr/guest_h5.md)
-
 - Configuration de gestion des clients
 
   - [Gestion des clients](/fr-fr/client_manage.md)  

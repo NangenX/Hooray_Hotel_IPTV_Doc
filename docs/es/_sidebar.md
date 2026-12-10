@@ -2,10 +2,6 @@
 
   - [Inicio rápido](/es/quickstart.md)
 
-- Autoservicio del huésped
-
-  - [H5 del huésped](/es/guest_h5.md)
-
 - Configuración de gestión de clientes
 
   - [Gestionar cliente](/es/client_manage.md)  

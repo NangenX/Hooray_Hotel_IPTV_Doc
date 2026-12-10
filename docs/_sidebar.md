@@ -2,10 +2,6 @@
 
   - [Quick start](quickstart.md)
 
-- Guest Self-Service
-
-  - [Guest H5](guest_h5.md)
-
 - Client Management Setting
 
   - [Client Manage](client_manage.md)  
