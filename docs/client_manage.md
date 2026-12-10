@@ -73,8 +73,6 @@ In the Client Status page, the administrator can operate the check-in and check-
 
 ![Device Management](_images/client/client_10.png ':size=80%')
 
-<!-- 📷 截图待补充：Client Information 设备管理视图 -->
-
 In `Client Information`, the device list is enhanced with device management capabilities. When a set-top box reports its status, the administrator can remotely operate the device without entering the guest room, which greatly reduces the IT maintenance cost.
 
 ### Device Telemetry
@@ -84,8 +82,6 @@ The device list shows the real-time telemetry reported by each set-top box, incl
 ### Device Detail
 
 ![Device Detail](_images/client/client_11.png ':size=80%')
-
-<!-- 📷 截图待补充：Device Detail 弹窗 -->
 
 Click the device `Detail` button to open the device detail dialog, where the information is grouped for easy viewing:
 
@@ -111,14 +107,10 @@ The administrator can remotely send the following commands to a device:
 
 ![Manual Batch Clean](_images/client/client_12.png ':size=80%')
 
-<!-- 📷 截图待补充：手动批量清理入口 -->
-
 On the device list, the administrator can select multiple devices and perform **manual batch cleaning** (`clear_guest_data`), which is usually used before a new guest checks in to protect the privacy of the previous guest.
 
 ### Check-Out Cleaning Whitelist
 
 ![Check-Out Cleaning Whitelist](_images/client/client_13.png ':size=80%')
-
-<!-- 📷 截图待补充：退房清理白名单弹窗 -->
 
 The check-out cleaning whitelist is configured on the `Client Information` page: press the `Whitelist` button to open the whitelist dialog, and enter the package names of the third-party apps to be cleaned (separated by commas, e.g. `com.netflix.ninja,com.google.android.youtube`). When a guest checks out (or a cleaning command is triggered), the terminal will clear the data of these packages locally. Leave it empty to disable automatic check-out cleaning.
