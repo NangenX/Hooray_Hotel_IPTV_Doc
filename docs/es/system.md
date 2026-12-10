@@ -64,23 +64,18 @@ Presione el botón `APK Upgrade` para cargar el apk. Después de hacer clic en e
 
 ## Configuración de medios de transmisión
 
-> Introducción
-
 ![Configuración de medios de transmisión](_images/setting/streaming_1.png ':size=80%')
 
-<!-- 📷 Captura pendiente: página de configuración de medios de transmisión -->
+En `Streaming Media Setting`, el administrador configura el servidor de medios de transmisión que usan los terminales para reproducir la TV en directo.
 
-En `Configuración de medios de transmisión`, el administrador configura las direcciones del servidor de medios de transmisión y del servidor de time-shift (TV en diferido), que utilizan los dispositivos terminales para reproducir transmisiones en vivo y programas en diferido.
+> **Nota**: esta página no se modifica normalmente después del despliegue. Cámbiela solo si el servidor de medios se ha trasladado; por ese motivo se muestra el aviso en la parte superior.
 
-<font color="red">**IP de medios de transmisión**</font>: En `IP de medios de transmisión`, introduzca la dirección IP del servidor de medios de transmisión.
+<font color="red">**Streaming IP**</font>: dirección IP del servidor de medios de transmisión.
 
-<font color="red">**Puerto de medios de transmisión**</font>: En `Puerto de medios de transmisión`, introduzca el puerto del servidor de medios de transmisión.
+<font color="red">**Streaming Port**</font>: puerto del servidor de medios de transmisión.
 
-<font color="red">**IP del servidor Time-shift**</font>: En `IP del servidor Time-shift`, introduzca la dirección IP del servidor de time-shift.
+En la versión actual, los campos de timeshift (TV con desplazamiento temporal) no se muestran en esta página.
 
-<font color="red">**Puerto del servidor Time-shift**</font>: En `Puerto del servidor Time-shift`, introduzca el puerto del servidor de time-shift.
-
-<font color="red">**Horas de Time-shift**</font>: En `Horas de Time-shift`, establezca cuántas horas de programas conserva el servidor de time-shift, lo que permite a los huéspedes ver programas anteriores dentro de esta ventana.
 
 ## Gráficos de datos
 
@@ -88,7 +83,6 @@ En `Configuración de medios de transmisión`, el administrador configura las di
 
 ![Gráficos de datos](_images/setting/charts_1.png ':size=80%')
 
-<!-- 📷 Captura pendiente: página de estadísticas de datos -->
 
 En `Gráficos de datos`, los administradores pueden ver las estadísticas de funcionamiento del sistema IPTV, incluyendo:
 

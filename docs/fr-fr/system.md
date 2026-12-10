@@ -62,23 +62,18 @@ Gérer les politiques de mise à jour APK (forcée ou non) selon les terminaux. 
 
 ## Paramètres du média de diffusion
 
-> Introduction
-
 ![Paramètres du média de diffusion](_images/setting/streaming_1.png ':size=80%')
 
-<!-- 📷 Capture à compléter : page des paramètres du média de diffusion -->
+Dans `Streaming Media Setting`, l'administrateur configure le serveur de diffusion utilisé par les terminaux pour lire la TV en direct.
 
-Dans `Paramètres du média de diffusion`, l'administrateur configure les adresses du serveur de streaming et du serveur de timeshift (TV en différé), utilisées par les terminaux pour lire les flux en direct et les programmes en différé.
+> **Remarque** : cette page n'est normalement pas modifiée après le déploiement. Ne la modifiez que si le serveur de diffusion a été déplacé ; l'avertissement en haut de la page le rappelle.
 
-<font color="red">**IP du média de diffusion**</font> : Dans `IP du média de diffusion`, saisissez l'adresse IP du serveur de streaming.
+<font color="red">**Streaming IP**</font> : adresse IP du serveur de diffusion.
 
-<font color="red">**Port du média de diffusion**</font> : Dans `Port du média de diffusion`, saisissez le port du serveur de streaming.
+<font color="red">**Streaming Port**</font> : port du serveur de diffusion.
 
-<font color="red">**IP du serveur Timeshift**</font> : Dans `IP du serveur Timeshift`, saisissez l'adresse IP du serveur de timeshift.
+Dans la version actuelle, les champs timeshift (TV différée) ne sont pas affichés sur cette page.
 
-<font color="red">**Port du serveur Timeshift**</font> : Dans `Port du serveur Timeshift`, saisissez le port du serveur de timeshift.
-
-<font color="red">**Heures de Timeshift**</font> : Dans `Heures de Timeshift`, définissez combien d'heures de programmes le serveur de timeshift conserve, permettant aux clients de regarder des programmes antérieurs dans cette fenêtre.
 
 ## Graphiques de données
 
@@ -86,7 +81,6 @@ Dans `Paramètres du média de diffusion`, l'administrateur configure les adress
 
 ![Graphiques de données](_images/setting/charts_1.png ':size=80%')
 
-<!-- 📷 Capture à compléter : page de statistiques de données -->
 
 Dans `Graphiques de données`, les administrateurs peuvent consulter les statistiques de fonctionnement du système IPTV, notamment :
 

@@ -66,23 +66,18 @@ Press `APK Upgrade` button will upload the apk, After clicking the APK upgrade b
 
 ## Streaming Media Setting
 
-> Introduction
-
 ![Streaming Media Setting](_images/setting/streaming_1.png ':size=80%')
 
-<!-- 📷 截图待补充：流媒体设置页面 -->
+In `Streaming Media Setting`, the administrator configures the streaming media server used by the terminal devices to play live streams.
 
-In `Streaming Media Setting`, the administrator configures the streaming media server and timeshift (time-shifted TV) server addresses, which are used by the terminal devices to play live streams and time-shifted programs.
+> **Note**: this page is normally not modified after deployment. Change it only when the streaming server has been moved - the warning at the top of the page is shown for that reason.
 
-<font color="red">**Streaming Media IP**</font>: In `Streaming Media IP`, enter the IP address of the streaming media server.
+<font color="red">**Streaming IP**</font>: In `Streaming IP`, enter the IP address of the streaming media server.
 
-<font color="red">**Streaming Media Port**</font>: In `Streaming Media Port`, enter the port of the streaming media server.
+<font color="red">**Streaming Port**</font>: In `Streaming Port`, enter the port of the streaming media server.
 
-<font color="red">**Timeshift Server IP**</font>: In `Timeshift Server IP`, enter the IP address of the timeshift server.
+The timeshift (time-shifted TV) fields are not shown on this page in the current version.
 
-<font color="red">**Timeshift Server Port**</font>: In `Timeshift Server Port`, enter the port of the timeshift server.
-
-<font color="red">**Timeshift Hours**</font>: In `Timeshift Hours`, set how many hours of programs the timeshift server keeps, allowing guests to watch back programs within this window.
 
 ## Data Charts
 
@@ -90,7 +85,6 @@ In `Streaming Media Setting`, the administrator configures the streaming media s
 
 ![Data Charts](_images/setting/charts_1.png ':size=80%')
 
-<!-- 📷 截图待补充：数据统计页面 -->
 
 In `Data Charts`, administrators can view the operating statistics of the IPTV system, including:
 
