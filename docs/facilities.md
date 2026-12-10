@@ -42,5 +42,5 @@ Press `Add` button to create new facility information.
 
 > Terminal Screen
 
-<!-- 截图待补充：终端展示效果（需真机截图，后台代码无法还原） -->
+![Facilities - Terminal](_images/facilities/facilities_4.png ':size=80%')
 

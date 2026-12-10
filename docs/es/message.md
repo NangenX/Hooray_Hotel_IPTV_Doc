@@ -2,7 +2,7 @@
 
 >Introducción
 
-<!-- 截图待补充：终端展示效果（滚动字幕、邮件提醒），需真机截图，后台代码无法还原 -->
+![Push Message - Rolling Subtitle](_images/17.png ':size=40%') ![Push Message - Email Reminder](_images/17-1.png ':size=40%')
 
 El servidor IPTV ofrece dos métodos de envío de mensajes:
 
@@ -16,6 +16,8 @@ El servidor IPTV ofrece dos métodos de envío de mensajes:
 En el sistema IPTV se puede enviar un mensaje en forma de correo electrónico, que se empuja directamente al cliente correspondiente; el cliente debe confirmar y abrirlo en el terminal para ver los detalles.
 
 Presione el botón `Add` para crear el `Email Message`.
+
+![Push Message - Email List](_images/17-4.png ':size=40%') ![Push Message - Email Detail](_images/17-5.png ':size=40%')
 
 ![Push Message-Email-1 ](_images/17-6.png)
 

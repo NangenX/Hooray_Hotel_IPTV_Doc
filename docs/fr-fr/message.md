@@ -2,7 +2,7 @@
 
 > Introduction
 
-<!-- 截图待补充：终端展示效果（滚动字幕、邮件提醒），需真机截图，后台代码无法还原 -->
+![Push Message - Rolling Subtitle](_images/17.png ':size=40%') ![Push Message - Email Reminder](_images/17-1.png ':size=40%')
 
 Deux modes de push côté serveur IPTV : `Rolling Subtitles` (bandeau défilant en haut de l'écran) et `Email` (notification cliquable pour voir le détail).
 
@@ -13,6 +13,8 @@ Deux modes de push côté serveur IPTV : `Rolling Subtitles` (bandeau défilant
 Envoi d'un message sous forme d'email directement au client, qui l'ouvre sur le terminal.
 
 Cliquez sur `Add` pour créer un email.
+
+![Push Message - Email List](_images/17-4.png ':size=40%') ![Push Message - Email Detail](_images/17-5.png ':size=40%')
 
 ![Push Message-Email-1 ](_images/17-6.png)
 

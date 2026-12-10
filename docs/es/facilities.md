@@ -50,6 +50,6 @@ Pulse el botón `Añadir` para crear nueva información de instalaciones.
 
 > Pantalla del terminal
 
-<!-- 截图待补充：终端展示效果（需真机截图，后台代码无法还原） -->
+![Facilities - Terminal](_images/facilities/facilities_4.png ':size=80%')
 
 <!-- 📷 Captura pendiente: efecto de visualización en el terminal -->

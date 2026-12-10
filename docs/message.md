@@ -2,7 +2,7 @@
 
 >Introduction
 
-<!-- 截图待补充：终端展示效果（滚动字幕、邮件提醒），需真机截图，后台代码无法还原 -->
+![Push Message - Rolling Subtitle](_images/17.png ':size=40%') ![Push Message - Email Reminder](_images/17-1.png ':size=40%')
 
 The IPTV server has two types of message push methods, the first is `Rolling Subtitles`, where scrolling subtitles scroll from right to left at the top of the screen. The second is `Email` form, after sending the message, Email appears as a reminder message, users need to click to view its details.
 
@@ -13,6 +13,8 @@ The IPTV server has two types of message push methods, the first is `Rolling Sub
 In the IPTV system, it is possible to send a message in the form of an Email, which can be pushed directly to the corresponding customer, and the customer needs to confirm and open it in the terminal to view the details.
 
 Press `Add` button to create the `Email Message`
+
+![Push Message - Email List](_images/17-4.png ':size=40%') ![Push Message - Email Detail](_images/17-5.png ':size=40%')
 
 ![Push Message-Email-1 ](_images/17-6.png)
 
