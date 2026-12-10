@@ -4,15 +4,11 @@
 
 ![License](_images/license/license_1.png ':size=80%')
 
-<!-- 📷 截图待补充：License 管理页面 -->
-
 In `License`, administrators manage the license of the IPTV system. The license controls the number of set-top boxes that can connect to the system and the validity period. When the license is invalid or expired, new terminals cannot register to the system.
 
 ## License Status
 
 ![License Status](_images/license/license_2.png ':size=80%')
-
-<!-- 📷 截图待补充：License 状态信息 -->
 
 The license page displays the current license information:
 
@@ -30,20 +26,14 @@ The license page displays the current license information:
 
 ![Fingerprint](_images/license/license_3.png ':size=80%')
 
-<!-- 📷 截图待补充：设备指纹 -->
-
-Press the `Fingerprint` button to generate the fingerprint of the current server. The fingerprint is a unique identifier of the server hardware; it must be provided to the license issuer so that a license bound to this server can be generated.
-
-Press the `Download` button to download the fingerprint file and send it to the license issuer.
+Press the `Download Machine Fingerprint JSON` button to generate the fingerprint of the current server and save it as a JSON file. The fingerprint is a unique identifier of the server hardware; send the file to the license issuer so that a license bound to this server can be generated.
 
 ## Upload License
 
 ![Upload License](_images/license/license_4.png ':size=80%')
 
-<!-- 📷 截图待补充：上传 License 文件 -->
-
 After obtaining the license file from the license issuer:
 
-1. Click the `Upload` button on the license page.
-2. In the pop-up dialog, select the license file.
-3. Press `Submit`. The system verifies the license file (signature, customer binding, expiry date and time rollback defense). If the verification passes, the license takes effect immediately; otherwise the failure reason is displayed on the page.
+1. Choose the license file with `Browse` in the `Select License File` field.
+2. Press the `Upload` button.
+3. The system verifies the license file (signature, customer binding, expiry date and time rollback defense). If the verification passes, the license takes effect immediately; otherwise the failure reason is displayed on the page.

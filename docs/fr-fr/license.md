@@ -4,15 +4,11 @@
 
 ![Licence](_images/license/license_1.png ':size=80%')
 
-<!-- 📷 Capture à compléter : page de gestion de la licence -->
-
 Dans `Licence`, les administrateurs gèrent la licence du système IPTV. La licence contrôle le nombre de décodeurs pouvant se connecter au système et la période de validité. Lorsque la licence est invalide ou expirée, les nouveaux terminaux ne peuvent pas s'enregistrer sur le système.
 
 ## État de la licence
 
 ![État de la licence](_images/license/license_2.png ':size=80%')
-
-<!-- 📷 Capture à compléter : informations sur l'état de la licence -->
 
 La page de licence affiche les informations actuelles de la licence :
 
@@ -30,20 +26,14 @@ La page de licence affiche les informations actuelles de la licence :
 
 ![Empreinte](_images/license/license_3.png ':size=80%')
 
-<!-- 📷 Capture à compléter : empreinte du serveur -->
-
-Appuyez sur le bouton `Empreinte` pour générer l'empreinte du serveur actuel. L'empreinte est un identifiant unique du matériel du serveur ; elle doit être fournie à l'émetteur de la licence afin qu'une licence liée à ce serveur puisse être générée.
-
-Appuyez sur le bouton `Télécharger` pour télécharger le fichier d'empreinte et l'envoyer à l'émetteur de la licence.
+Appuyez sur le bouton `Download Machine Fingerprint JSON` pour générer l'empreinte du serveur actuel et l'enregistrer dans un fichier JSON. L'empreinte est un identifiant unique du matériel du serveur ; envoyez le fichier à l'émetteur de la licence afin qu'il génère une licence liée à ce serveur.
 
 ## Télécharger la licence
 
 ![Télécharger la licence](_images/license/license_4.png ':size=80%')
 
-<!-- 📷 Capture à compléter : téléchargement du fichier de licence -->
-
 Après avoir obtenu le fichier de licence auprès de l'émetteur :
 
-1. Cliquez sur le bouton `Télécharger` sur la page de licence.
-2. Dans la boîte de dialogue, sélectionnez le fichier de licence.
-3. Appuyez sur `Soumettre`. Le système vérifie le fichier de licence (signature, liaison client, date d'expiration et défense contre le recul de l'horloge). Si la vérification réussit, la licence prend effet immédiatement ; sinon, la raison de l'échec est affichée sur la page.
+1. Choisissez le fichier de licence via `Browse` dans le champ `Select License File`.
+2. Appuyez sur le bouton `Upload`.
+3. Le système vérifie le fichier de licence (signature, liaison client, date d'expiration et défense contre le recul de l'horloge). Si la vérification réussit, la licence prend effet immédiatement ; sinon, la raison de l'échec est affichée sur la page.
