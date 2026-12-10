@@ -52,6 +52,22 @@ In `Setting`, the administrator configures the basic information that needs to b
 - `None`: PMS integration is disabled.
 - When a PMS type is selected, fill in the `PMS Server Info` (the PMS server address). The IPTV system will integrate with the PMS (e.g. for automatic check-in/check-out and bill synchronization). The switch, address and port of the PMS are configured by the administrator.
 
+## Server Information
+
+> Introduction
+
+![Server Information](_images/setting/server_1.png ':size=80%')
+
+`Server Information` shows the live status of the server that hosts the IPTV system. The page reads the values from the server and refreshes automatically every 3 seconds:
+
+- **OS**: architecture, data model, description, vendor and version of the operating system.
+- **CPU**: model, frequency and cache of each core, with user / system / combined / idle usage.
+- **Rigid Disk**: used, total and available space of each partition, with a usage bar.
+- **Net**: address, type, current download/upload rate, MAC address and cumulative traffic of each network interface.
+
+> **Note**: a dash means the value is not available at that moment. Refreshing pauses while the browser tab is in the background and resumes when it becomes visible again.
+
+
 ## Version
 
 >Introduction

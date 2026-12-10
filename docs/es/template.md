@@ -16,6 +16,15 @@ En `Plantillas`, los administradores pueden crear y gestionar plantillas de inte
 
 <!-- 📷 Captura pendiente: página Lista de plantillas -->
 
+### Activar / desactivar una plantilla
+
+Solo una plantilla está activa a la vez. La plantilla activa es la que se entrega a los terminales; las demás permanecen en la lista pero no se usan.
+
+- `Apply`: en el menú `...` de la plantilla, pulse `Apply` para activarla. La plantilla que estaba activa se desactiva automáticamente.
+- `Disable`: solo aparece en la plantilla activa. La desactiva sin eliminarla; si no hay ninguna plantilla activa, los terminales usan su interfaz integrada.
+
+La plantilla activa se marca con la etiqueta `Applying...` bajo su nombre.
+
 En `Lista de plantillas`, los administradores pueden ver, crear, editar y eliminar plantillas.
 
 Pulse el botón `Añadir` para crear una nueva plantilla.

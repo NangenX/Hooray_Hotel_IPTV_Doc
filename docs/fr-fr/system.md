@@ -52,6 +52,22 @@ Configurer les informations de base synchronisées vers les terminaux, les arri�
 - `Aucun` : l'intégration du PMS est désactivée.
 - Lorsqu'un type de PMS est sélectionné, saisissez les `Informations du serveur PMS` (l'adresse du serveur PMS). Le système IPTV s'intégrera au PMS (ex. pour l'enregistrement/départ automatique des clients et la synchronisation des factures). L'interrupteur, l'adresse et le port du PMS sont configurés par l'administrateur.
 
+## Informations serveur
+
+> Introduction
+
+![Informations serveur](_images/setting/server_1.png ':size=80%')
+
+`Server Information` affiche l'état en temps réel du serveur qui héberge le système IPTV. La page lit les valeurs sur le serveur et s'actualise automatiquement toutes les 3 secondes :
+
+- **OS** : architecture, modèle de données, description, fournisseur et version du système d'exploitation.
+- **CPU** : modèle, fréquence et cache de chaque cœur, avec l'utilisation utilisateur / système / combinée / inactive.
+- **Rigid Disk** : espace utilisé, total et disponible de chaque partition, avec une barre d'utilisation.
+- **Net** : adresse, type, débit de téléchargement/envoi actuel, adresse MAC et trafic cumulé de chaque interface.
+
+> **Remarque** : un tiret indique que la valeur n'est pas disponible à cet instant. L'actualisation est suspendue lorsque l'onglet est en arrière-plan et reprend dès qu'il redevient visible.
+
+
 ## Version
 
 > Introduction

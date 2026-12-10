@@ -52,6 +52,22 @@ En `Setting`, el administrador configura la información básica que debe sincro
 - `Ninguno`: la integración con el PMS está desactivada.
 - Cuando se selecciona un tipo de PMS, rellene la `Información del servidor PMS` (la dirección del servidor PMS). El sistema IPTV se integrará con el PMS (p. ej. para la entrada/salida automática de huéspedes y la sincronización de facturas). El conmutador, la dirección y el puerto del PMS los configura el administrador.
 
+## Información del servidor
+
+> Introducción
+
+![Información del servidor](_images/setting/server_1.png ':size=80%')
+
+`Server Information` muestra el estado en tiempo real del servidor que aloja el sistema IPTV. La página lee los valores del servidor y se actualiza automáticamente cada 3 segundos:
+
+- **OS**: arquitectura, modelo de datos, descripción, proveedor y versión del sistema operativo.
+- **CPU**: modelo, frecuencia y caché de cada núcleo, con uso de usuario / sistema / combinado / inactivo.
+- **Rigid Disk**: espacio usado, total y disponible de cada partición, con barra de uso.
+- **Net**: dirección, tipo, velocidad de descarga/carga actual, MAC y tráfico acumulado de cada interfaz.
+
+> **Nota**: un guion indica que el valor no está disponible en ese momento. La actualización se pausa cuando la pestaña está en segundo plano y se reanuda al volver a ella.
+
+
 ## Version
 
 >Introducción

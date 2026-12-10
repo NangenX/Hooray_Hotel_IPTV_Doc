@@ -1,6 +1,6 @@
 # Documentación en línea de Hooray IPTV
 
-> Basado en la plataforma Hooray Hotel IPTV v2.0.9.
+> Basado en la plataforma Hooray Hotel IPTV v2.0.14.
 
 ## Descripción general
 

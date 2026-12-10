@@ -24,7 +24,7 @@ Presione el botón `Add` para crear el rol de gerente
 
 <font color="red">**Description**</font>: En `Description`, el administrador establece la información de descripción del rol administrativo correspondiente, que se utiliza para describir qué permisos tiene el rol.
 
-<font color="red">**Authority**</font>: En `Authority`, el administrador necesita marcar los permisos que tiene este rol administrativo. Los permisos se pueden dividir en Ver/Agregar/Editar/Eliminar. La lista de permisos también cubre los nuevos módulos de v2.0.9, incluidos los **comandos de dispositivo** (p. ej. reinicio remoto, recuperación de registros, limpieza de datos de huéspedes) y las **operaciones de plantillas**, de modo que el administrador puede conceder acceso granular a cada módulo.
+<font color="red">**Authority**</font>: En `Authority`, el administrador necesita marcar los permisos que tiene este rol administrativo. Los permisos se pueden dividir en Ver/Agregar/Editar/Eliminar. La lista de permisos también cubre los nuevos módulos de v2.0.14, incluidos los **comandos de dispositivo** (p. ej. reinicio remoto, recuperación de registros, limpieza de datos de huéspedes) y las **operaciones de plantillas**, de modo que el administrador puede conceder acceso granular a cada módulo.
 
 <font color="red">**Remarks**</font>: En `Remarks`, el administrador rellena la información que necesita ser anotada para ese rol.
 

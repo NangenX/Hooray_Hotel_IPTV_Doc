@@ -24,7 +24,7 @@ Cliquez sur `Add` pour créer un rôle.
 
 <font color="red">**Description**</font> : description des permissions associées.
 
-<font color="red">**Authority**</font> : cocher les droits View/Add/Edit/Delete pour ce rôle. La liste des droits couvre également les nouveaux modules de v2.0.9, notamment les **commandes d'appareil** (ex. redémarrage à distance, récupération de journaux, nettoyage des données invité) et les **opérations de modèles**, ce qui permet à l'administrateur d'accorder un accès fin à chaque module.
+<font color="red">**Authority**</font> : cocher les droits View/Add/Edit/Delete pour ce rôle. La liste des droits couvre également les nouveaux modules de v2.0.14, notamment les **commandes d'appareil** (ex. redémarrage à distance, récupération de journaux, nettoyage des données invité) et les **opérations de modèles**, ce qui permet à l'administrateur d'accorder un accès fin à chaque module.
 
 <font color="red">**Remarks**</font> : notes complémentaires sur le rôle.
 

@@ -16,6 +16,15 @@ Dans `Modèles`, les administrateurs peuvent créer et gérer des modèles d'int
 
 <!-- 📷 Capture à compléter : page Liste des modèles -->
 
+### Activer / désactiver un modèle
+
+Un seul modèle est actif à la fois. Le modèle actif est celui qui est envoyé aux terminaux ; les autres restent dans la liste mais ne sont pas utilisés.
+
+- `Apply` : dans le menu `...` du modèle, cliquez sur `Apply` pour l'activer. Le modèle précédemment actif est désactivé automatiquement.
+- `Disable` : affiché uniquement sur le modèle actif. Il le désactive sans le supprimer ; si aucun modèle n'est actif, les terminaux utilisent leur interface intégrée.
+
+Le modèle actif est signalé par l'étiquette `Applying...` sous son nom.
+
 Dans `Liste des modèles`, les administrateurs peuvent consulter, créer, modifier et supprimer des modèles.
 
 Appuyez sur le bouton `Ajouter` pour créer un nouveau modèle.

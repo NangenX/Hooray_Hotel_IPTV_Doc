@@ -1,6 +1,6 @@
 ﻿# Онлайн-документация Hooray IPTV
 
-> Версия платформы: Hooray Hotel IPTV v2.0.9
+> Версия платформы: Hooray Hotel IPTV v2.0.14
 
 ## Обзор
 

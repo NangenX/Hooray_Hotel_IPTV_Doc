@@ -14,6 +14,15 @@ In `Template`, administrators can create and manage TV interface templates. Temp
 
 In `Template List`, administrators can view, create, edit, and delete templates.
 
+### Enable / Disable a template
+
+Only one template is active at a time. The active template is the one delivered to the TV boxes; the other templates stay in the list but are not used.
+
+- `Apply` - in the template's `...` menu, press `Apply` to make this template active. The previously active template is deactivated automatically.
+- `Disable` - shown only on the active template. It deactivates the template without deleting it; when no template is active, the TV boxes use their built-in interface.
+
+The active template is marked with an `Applying...` label under its name.
+
 Press `Add` button to create a new template.
 
 <!-- 待核实：当前列表页的 Add 按钮直接进入编辑器（list.js:369-371），未出现 ID/Type/Version 表单；下方四个字段的描述可能对应旧版本，需与产品核对后再定稿 -->
