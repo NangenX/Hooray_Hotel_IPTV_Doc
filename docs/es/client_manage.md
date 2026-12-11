@@ -4,7 +4,7 @@
 
 ![Menú de Cliente](_images/client/client_1.png ':size=40%')
 
-En `Client Menu`, el administrador necesita configurar la información de equipo correspondiente en `Room Category`, `Client Information` y `Client Status` y operar el check-in y check-out de visitantes.
+En `Client Menu`, el administrador necesita configurar la información de equipo correspondiente en `Room Category`, `Room Information` y `Room Status` y operar el check-in y check-out de visitantes.
 
 ## Categoría de Sala
 
@@ -20,15 +20,15 @@ Presione el botón `Add` para crear la `Room Category`
 
 1. <font color="red">**Group Name**</font>: En `Group Name`, el administrador establece el nombre de categoría lógica.
 
-## Información de Cliente
+## Información de Habitación
 
 >Introducción
 
 ![Información de Cliente](_images/client/client_4.png)
 
-En `Client information`, esta página muestra todos los dispositivos actualmente en línea y fuera de línea. El administrador puede administrar el nombre del dispositivo y el estado del `WIFI hotspot status` (abandonado) a través de esta página. En la lista de dispositivos, puede ver la clasificación a la que pertenece el dispositivo, el número de habitación correspondiente y otra información de dispositivo, etc.
+En `Room Information`, esta página muestra todos los dispositivos actualmente en línea y fuera de línea. El administrador puede administrar el nombre del dispositivo y el estado del `WIFI hotspot status` (abandonado) a través de esta página. En la lista de dispositivos, puede ver la clasificación a la que pertenece el dispositivo, el número de habitación correspondiente y otra información de dispositivo, etc.
 
-Presione el botón `Add` para crear la `Client information`
+Presione el botón `Add` para crear la `Room Information`
 
 ![Información de Cliente - Agregar](_images/client/client_5.png ':size=40%') ![Información de Cliente - Editar](_images/client/client_6.png ':size=40%')
 
@@ -42,7 +42,7 @@ Presione el botón `Add` para crear la `Client information`
 
 <font color="red">**WiFi**</font>: En `WiFi`, el administrador puede ENCENDER y APAGAR la función de punto de acceso del dispositivo, y puede establecer el nombre y contraseña del WiFi de la función de punto de acceso. Debido a la protección de Google para Android, esta función ya no se puede habilitar.
 
-## Estado de Cliente
+## Estado de Habitación
 
 >Introducción
 
@@ -97,7 +97,7 @@ Con el botón de comando de cada fila, el administrador puede controlar el equip
 | Comando | Descripción |
 |---|---|
 | **reboot** | Reinicia el equipo de forma remota. |
-| **clear_guest_data** | Borra los datos del huésped en apps de terceros (sesión y caché de Netflix/YouTube, etc.). Los paquetes a limpiar los define la lista blanca de limpieza al check-out en `Client Information`. |
+| **clear_guest_data** | Borra los datos del huésped en apps de terceros (sesión y caché de Netflix/YouTube, etc.). Los paquetes a limpiar los define la lista blanca de limpieza al check-out en `Room Information`. |
 | **get_telemetry** | Pide al equipo que informe ahora mismo su estado de ejecución (uso de CPU/memoria). |
 | **get_logs** | Pide al equipo el texto de su registro (hasta 100 KB). El contenido se consulta con `View Log` en el historial. |
 

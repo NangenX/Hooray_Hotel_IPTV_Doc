@@ -4,7 +4,7 @@
 
 ![Client Menu](_images/client/client_1.png ':size=40%')
 
-Dans le `Client Menu`, l'administrateur configure les informations d'équipement via `Room Category`, `Client Information` et `Client Status`, puis gère les arrivées/départs des clients.
+Dans le `Client Menu`, l'administrateur configure les informations d'équipement via `Room Category`, `Room Information` et `Room Status`, puis gère les arrivées/départs des clients.
 
 ## Room Category
 
@@ -20,17 +20,17 @@ Cliquez sur `Add` pour créer une catégorie.
 
 1. <font color="red">**Group Name**</font> : nom de la catégorie.
 
-## Client Information
+## Room Information
 
 > Introduction
 
-![Client Information](_images/client/client_4.png)
+![Room Information](_images/client/client_4.png)
 
 Page listant tous les terminaux en ligne/hors ligne. On peut gérer le nom du terminal et voir sa catégorie, le numéro de chambre et autres infos.
 
 Cliquez sur `Add` pour créer une fiche terminal.
 
-![Client Information - Add](_images/client/client_5.png ':size=40%') ![Client Information - Edit](_images/client/client_6.png ':size=40%')
+![Room Information - Add](_images/client/client_5.png ':size=40%') ![Room Information - Edit](_images/client/client_6.png ':size=40%')
 
 <font color="red">**MAC Address**</font> : ajouter manuellement le MAC si le terminal n'est pas découvert automatiquement. Sinon, il est en lecture seule.
 
@@ -42,15 +42,15 @@ Cliquez sur `Add` pour créer une fiche terminal.
 
 <font color="red">**WiFi**</font> : activation du hotspot et configuration SSID/mot de passe (fonction désormais indisponible sur Android).
 
-## Client Status
+## Room Status
 
 > Introduction
 
-![Client Status](_images/client/client_7.png)
+![Room Status](_images/client/client_7.png)
 
 Permet d'enregistrer les arrivées/départs. Pour un appareil non check-in, on voit l'historique client/consommation. Pour un appareil check-in, on peut gérer commandes en ligne, consommations, infos invité, historiques et check-out.
 
-![Client Status Check-In Status](_images/client/client_8.png)
+![Room Status Check-In Status](_images/client/client_8.png)
 
 <font color="red">**Request**</font> : ouvre la page de réservation en cours pour valider ou supprimer la commande (retour d'état dans l'app hôtel).
 
@@ -62,7 +62,7 @@ Permet d'enregistrer les arrivées/départs. Pour un appareil non check-in, on v
 
 <font color="red">**Check-Out**</font> : met l'appareil en état départ (services indisponibles).
 
-![Client Status Check-In Status](_images/client/client_9.png)
+![Room Status Check-In Status](_images/client/client_9.png)
 
 <font color="red">**Check-In**</font> : enregistrer l'invité (nom et message de bienvenue affiché sur l'écran). La liste des messages disponibles se configure dans `Custom Setting` → `Welcome Words`.
 
@@ -97,7 +97,7 @@ Le bouton de commande de chaque ligne permet de piloter l'appareil sans entrer d
 | Commande | Description |
 |---|---|
 | **reboot** | Redémarre l'appareil à distance. |
-| **clear_guest_data** | Efface les données client des applications tierces (session et cache Netflix/YouTube, etc.). Les paquets nettoyés sont définis par la liste blanche de nettoyage au départ dans `Client Information`. |
+| **clear_guest_data** | Efface les données client des applications tierces (session et cache Netflix/YouTube, etc.). Les paquets nettoyés sont définis par la liste blanche de nettoyage au départ dans `Room Information`. |
 | **get_telemetry** | Demande à l'appareil de remonter immédiatement son état (CPU/mémoire). |
 | **get_logs** | Demande le journal de l'appareil (jusqu'à 100 Ko). Le contenu se consulte avec `View Log` dans l'historique. |
 

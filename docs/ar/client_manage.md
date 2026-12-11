@@ -4,7 +4,7 @@
 
 ![Client Menu](_images/client/client_1.png ':size=40%')
 
-في `Client Menu`، يحتاج المسؤول إلى تكوين معلومات المعدات المقابلة في `Room Category` و `Client Information` و `Client Status` وإجراء عمليات تسجيل الدخول والخروج للزوار.
+في `Client Menu`، يحتاج المسؤول إلى تكوين معلومات المعدات المقابلة في `Room Category` و `Room Information` و `Room Status` وإجراء عمليات تسجيل الدخول والخروج للزوار.
 
 ## Room Category
 
@@ -20,19 +20,19 @@
 
 1. <font color="red">**Group Name**</font>: في `Group Name`، يقوم المسؤول بتعيين اسم الفئة المنطقية.
 
-## Client Information
+## Room Information
 
 >مقدمة
 
-![Client Information](_images/client/client_4.png)
+![Room Information](_images/client/client_4.png)
 
-في `Client information`، تعرض هذه الصفحة جميع الأجهزة المتصلة وغير المتصلة حاليًا، يمكن للمسؤول إدارة اسم الجهاز و `WIFI hotspot status` (مهجور) من خلال هذه الصفحة، وفي قائمة الأجهزة، يمكنك عرض التصنيف الذي ينتمي إليه الجهاز ورقم الغرفة المقابل ومعلومات الجهاز الأخرى وما إلى ذلك.
+في `Room Information`، تعرض هذه الصفحة جميع الأجهزة المتصلة وغير المتصلة حاليًا، يمكن للمسؤول إدارة اسم الجهاز و `WIFI hotspot status` (مهجور) من خلال هذه الصفحة، وفي قائمة الأجهزة، يمكنك عرض التصنيف الذي ينتمي إليه الجهاز ورقم الغرفة المقابل ومعلومات الجهاز الأخرى وما إلى ذلك.
 
-اضغط على زر `Add` لإنشاء `Client Information`
+اضغط على زر `Add` لإنشاء `Room Information`
 
-![Client Information - Add](_images/client/client_5.png ':size=40%') ![Client Information - Edit](_images/client/client_6.png ':size=40%')
+![Room Information - Add](_images/client/client_5.png ':size=40%') ![Room Information - Edit](_images/client/client_6.png ':size=40%')
 
-<font color="red">**MAC Address**</font> في `Mac Address`، إذا لم يكن الجهاز في `Client Information`، فيمكن إضافته يدويًا عن طريق إدخال عنوان MAC، وإذا تم اكتشاف الجهاز بواسطة خادم hotel IPTV، فلا يمكن إلا عرض MAC.
+<font color="red">**MAC Address**</font> في `Mac Address`، إذا لم يكن الجهاز في `Room Information`، فيمكن إضافته يدويًا عن طريق إدخال عنوان MAC، وإذا تم اكتشاف الجهاز بواسطة خادم hotel IPTV، فلا يمكن إلا عرض MAC.
 
 <font color="red">**IP**</font> في `IP`، يعرض معلومات حول عنوان IP لآخر مرة كان فيها الجهاز متصلاً.
 
@@ -42,15 +42,15 @@
 
 <font color="red">**WiFi**</font> في `WIFI`، يمكن للمسؤول تشغيل وإيقاف وظيفة نقطة الاتصال للجهاز، ويمكنه تعيين اسم WIFI لوظيفة نقطة الاتصال وكلمة المرور. بسبب حماية Google لنظام Android، لم يعد من الممكن تمكين هذه الميزة.
 
-## Client Status
+## Room Status
 
 >مقدمة
 
-![Client Status](_images/client/client_7.png)
+![Room Status](_images/client/client_7.png)
 
-في صفحة `Client Status`، يمكن للمسؤول إجراء عمليات تسجيل الدخول والخروج للمعدات المقابلة، ويمكن للمعدات غير المسجلة الدخول عرض معلومات العملاء المسجلين مسبقًا وسجلات استهلاكهم. يمكن للأجهزة المسجلة الدخول إجراء عمليات الطلبات عبر الإنترنت، وسجلات الاستهلاك، وتحرير معلومات الضيف، وعرض سجلات تسجيل الدخول السابقة وعمليات تسجيل الخروج.
+في صفحة `Room Status`، يمكن للمسؤول إجراء عمليات تسجيل الدخول والخروج للمعدات المقابلة، ويمكن للمعدات غير المسجلة الدخول عرض معلومات العملاء المسجلين مسبقًا وسجلات استهلاكهم. يمكن للأجهزة المسجلة الدخول إجراء عمليات الطلبات عبر الإنترنت، وسجلات الاستهلاك، وتحرير معلومات الضيف، وعرض سجلات تسجيل الدخول السابقة وعمليات تسجيل الخروج.
 
-![Client Status Check-In Status](_images/client/client_8.png)
+![Room Status Check-In Status](_images/client/client_8.png)
 
 <font color="red">**Request**</font> انقر على زر `request`، وسينتقل إلى صفحة عملية الحجز الحالية للضيف، في الصفحة، يمكن للمسؤول عرض حجز الضيف للغرفة، ويقوم المسؤول من خلال زر العملية بتأكيد الطلب أو حذف الطلب. بعد العملية المقابلة، سيتم إرجاع النتيجة إلى الضيف وعرض حالة تطبيق الفندق.
 
@@ -62,7 +62,7 @@
 
 <font color="red">**Check-Out**</font> بعد النقر على زر `Check-Out`، يدخل الجهاز تلقائيًا إلى حالة تسجيل الخروج، حيث تكون جميع الخدمات غير متاحة.
 
-![Client Status Check-In Status](_images/client/client_9.png)
+![Room Status Check-In Status](_images/client/client_9.png)
 
 <font color="red">**Check-In**</font> انقر على زر `Check-In`، يحتاج المسؤول إلى ملء اسم عميل تسجيل الدخول ورسالة الترحيب المعروضة على الشاشة الكبيرة. تُضبط قائمة الرسائل المتاحة في `Custom Setting` → `Welcome Words`.
 
@@ -97,7 +97,7 @@
 | الأمر | الوصف |
 |---|---|
 | **reboot** | إعادة تشغيل الجهاز عن بُعد. |
-| **clear_guest_data** | مسح بيانات الضيف في تطبيقات الطرف الثالث (جلسة Netflix/YouTube وذاكرتها المؤقتة). تُحدد الحزم من القائمة البيضاء لتنظيف تسجيل الخروج في `Client Information`. |
+| **clear_guest_data** | مسح بيانات الضيف في تطبيقات الطرف الثالث (جلسة Netflix/YouTube وذاكرتها المؤقتة). تُحدد الحزم من القائمة البيضاء لتنظيف تسجيل الخروج في `Room Information`. |
 | **get_telemetry** | طلب تقرير فوري عن حالة التشغيل (استخدام CPU والذاكرة). |
 | **get_logs** | طلب نص سجل الجهاز (حتى 100 كيلوبايت)، ويُعرض بـ `View Log` في سجل الأوامر. |
 

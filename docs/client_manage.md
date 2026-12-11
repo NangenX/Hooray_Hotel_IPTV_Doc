@@ -4,7 +4,7 @@
 
 ![Client Menu](_images/client/client_1.png ':size=40%')
 
-In `Client Menu`, the administrator needs to configure the corresponding equipment information in `Room Category`, `Client Information` and `Client Status` and operate the check-in and check-out of visitors.
+In `Client Menu`, the administrator needs to configure the corresponding equipment information in `Room Category`, `Room Information` and `Room Status` and operate the check-in and check-out of visitors.
 
 ## Room Category
 
@@ -20,19 +20,19 @@ Press `Add` button to create the `Room Category`
 
 1. <font color="red">**Group Name**</font>: In `Group Name`, the administrator sets the logical category name.
 
-## Client Information
+## Room Information
 
 >Introduction
 
-![Client Information](_images/client/client_4.png)
+![Room Information](_images/client/client_4.png)
 
-In `Client information`, this page displays all the current online and offline devices, the administrator can manage the device name and `WIFI hotspot status` (abandoned) through this page, and in the device list, you can view the classification to which the device belongs, the corresponding room number and other device information and so on.
+In `Room Information`, this page displays all the current online and offline devices, the administrator can manage the device name and `WIFI hotspot status` (abandoned) through this page, and in the device list, you can view the classification to which the device belongs, the corresponding room number and other device information and so on.
 
-Press `Add` button to create the `Client Information`
+Press `Add` button to create the `Room Information`
 
-![Client Information - Add](_images/client/client_5.png ':size=40%') ![Client Information - Edit](_images/client/client_6.png ':size=40%')
+![Room Information - Add](_images/client/client_5.png ':size=40%') ![Room Information - Edit](_images/client/client_6.png ':size=40%')
 
-<font color="red">**MAC Address**</font> In `Mac Address`, if the device is not in Client Information, then it can be added manually by entering the MAC address, and if the device has been discovered by the hotel IPTV server, the MAC can only be viewed.
+<font color="red">**MAC Address**</font> In `Mac Address`, if the device is not in Room Information, then it can be added manually by entering the MAC address, and if the device has been discovered by the hotel IPTV server, the MAC can only be viewed.
 
 <font color="red">**IP**</font> In `IP`, displays information about the IP address of the last time the device was online.
 
@@ -43,15 +43,15 @@ Press `Add` button to create the `Client Information`
 <font color="red">**WiFi**</font> In `WIFI`, the administrator can ON and OFF the device hotspot function, and can set the hotspot function WIFI name and password. Due to Google's protection for Android this feature can no longer be enabled.
 
 
-## Client Status
+## Room Status
 
 >Introduction
 
-![Client Status](_images/client/client_7.png)
+![Room Status](_images/client/client_7.png)
 
-In the Client Status page, the administrator can operate the check-in and check-out of the corresponding equipment, and the unchecked-in equipment can view the information of the previously checked-in customers and their consumption records. The checked-in devices can operate online orders, consumption records, edit guest information, view previous check-in records and check-out operations.
+In the Room Status page, the administrator can operate the check-in and check-out of the corresponding equipment, and the unchecked-in equipment can view the information of the previously checked-in customers and their consumption records. The checked-in devices can operate online orders, consumption records, edit guest information, view previous check-in records and check-out operations.
 
-![Client Status Check-In Status](_images/client/client_8.png)
+![Room Status Check-In Status](_images/client/client_8.png)
 
 <font color="red">**Request**</font> Click the `request` button, will jump to the guest's current booking operation page, in the page, administrator can view the guest's booking of the room, the administrator through the operation button to confirm the order or delete the order. After the corresponding operation, the result will be returned to the guest and presented status of the hotel app.
 
@@ -63,7 +63,7 @@ In the Client Status page, the administrator can operate the check-in and check-
 
 <font color="red">**Check-Out**</font> After clicking the `Check-Out` button, the device automatically enters the Check-Out state, in which all services are unavailable.
 
-![Client Status Check-In Status](_images/client/client_9.png)
+![Room Status Check-In Status](_images/client/client_9.png)
 
 <font color="red">**Check-In**</font> Click the `Check-In` button, the administrator needs to fill in the name of the check-in customer and the welcome message displayed on the big screen. The greetings available in the list are configured in `Custom Setting` → `Welcome Words`.
 
@@ -73,7 +73,7 @@ In the Client Status page, the administrator can operate the check-in and check-
 
 ![Device Management](_images/client/client_10.png ':size=80%')
 
-In `Client Information`, the device list is enhanced with device management capabilities. When a set-top box reports its status, the administrator can remotely operate the device without entering the guest room, which greatly reduces the IT maintenance cost.
+In `Room Information`, the device list is enhanced with device management capabilities. When a set-top box reports its status, the administrator can remotely operate the device without entering the guest room, which greatly reduces the IT maintenance cost.
 
 ### Device Telemetry
 
@@ -98,7 +98,7 @@ With the command button on a device row, the administrator can control the box w
 | Command | Description |
 |---|---|
 | **reboot** | Remotely restart the set-top box. |
-| **clear_guest_data** | Clear the guest data of third-party apps on the device (e.g. Netflix/YouTube login state and cache). The packages to be cleaned are controlled by the check-out cleaning whitelist configured on the `Client Information` page (see `Check-Out Cleaning Whitelist`). |
+| **clear_guest_data** | Clear the guest data of third-party apps on the device (e.g. Netflix/YouTube login state and cache). The packages to be cleaned are controlled by the check-out cleaning whitelist configured on the `Room Information` page (see `Check-Out Cleaning Whitelist`). |
 | **get_telemetry** | Ask the device to immediately report its current running status (CPU/memory usage). |
 | **get_logs** | Ask the device to return its log text (up to 100KB). The returned content can be viewed with `View Log` in the command history. |
 
@@ -118,4 +118,4 @@ On the device list, the administrator can select multiple devices and perform **
 
 ![Check-Out Cleaning Whitelist](_images/client/client_13.png ':size=80%')
 
-The check-out cleaning whitelist is configured on the `Client Information` page: press the `Whitelist` button to open the whitelist dialog, and enter the package names of the third-party apps to be cleaned (separated by commas, e.g. `com.netflix.ninja,com.google.android.youtube`). When a guest checks out (or a cleaning command is triggered), the terminal will clear the data of these packages locally. Leave it empty to disable automatic check-out cleaning.
+The check-out cleaning whitelist is configured on the `Room Information` page: press the `Whitelist` button to open the whitelist dialog, and enter the package names of the third-party apps to be cleaned (separated by commas, e.g. `com.netflix.ninja,com.google.android.youtube`). When a guest checks out (or a cleaning command is triggered), the terminal will clear the data of these packages locally. Leave it empty to disable automatic check-out cleaning.
