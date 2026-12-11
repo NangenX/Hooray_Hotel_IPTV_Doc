@@ -2,7 +2,7 @@
 
 > Введение
 
-![Program Menu](/_images/program/program_1.png)
+![Program Menu](/_images/program/program_1.png ':size=40%')
 
 Здесь настраиваются разделы `Live` и `VOD`.
 
@@ -10,11 +10,11 @@
 
 > Введение
 
-![Live Category](/_images/program/program_2.png)
+![Live Category](/_images/program/program_2.png ':size=80%')
 
 Здесь создаются категории live-каналов. Категории упорядочивают источники и упрощают поиск. Нажмите `Add`, чтобы добавить категорию; привяжите источники и загрузите постер.
 
-![Live Category-Add](/_images/program/program_3.png)
+![Live Category-Add](/_images/program/program_3.png ':size=80%')
 
 1. <font color="red">**ID**</font>: генерируется системой; меньший ID — выше в списке (можно менять в редактировании).
 2. <font color="red">**Name**</font>: название категории.
@@ -28,11 +28,11 @@
 
 > Введение
 
-![Live Channel](/_images/program/program_4.png)
+![Live Channel](/_images/program/program_4.png ':size=80%')
 
 Здесь добавляются/редактируются/удаляются live-каналы (поддерживаются UDP/RTP/HTTP-TS/FLV/RTMP/RTMPS/HLS/DASH и др.). Нажмите `Add`, чтобы создать канал.
 
-![Live Channel Add Detail](/_images/program/program_5.png)
+![Live Channel Add Detail](/_images/program/program_5.png ':size=80%')
 
 1. <font color="red"> **ID** </font>: генерируется системой; можно править без конфликтов. Меньший ID — выше в списке.
 2. <font color="red"> **Name** </font>: имя канала на приставке.

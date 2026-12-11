@@ -2,7 +2,7 @@
 
 > Introduction
 
-![Video On Demand Menu](_images/program/program_6.png)
+![Video On Demand Menu](_images/program/program_6.png ':size=40%')
 
 Le module `Video On Demand` permet de gérer les `VOD Type`, `VOD Movie` et `Video Upload`.
 
@@ -10,11 +10,11 @@ Le module `Video On Demand` permet de gérer les `VOD Type`, `VOD Movie` et `Vid
 
 > Introduction
 
-![Video On Demand Menu](_images/program/program_7.png)
+![Video On Demand Menu](_images/program/program_7.png ':size=80%')
 
 Créer/éditer/supprimer des catégories de films pour organiser la bibliothèque et faciliter la recherche côté abonné.
 
-![VOD Type Detail](_images/program/program_8.png)
+![VOD Type Detail](_images/program/program_8.png ':size=80%')
 
 1. <font color="red">**ID**</font> : généré automatiquement, modifiable (unique). Ordre d'affichage des catégories (plus petit = plus haut).
 
@@ -24,11 +24,11 @@ Créer/éditer/supprimer des catégories de films pour organiser la bibliothèqu
 
 > Introduction
 
-![VOD Movie](_images/program/program_9.png)
+![VOD Movie](_images/program/program_9.png ':size=80%')
 
 Ajouter/éditer/supprimer les films et lier les fichiers vidéo. Visualiser le poster, les infos et le nombre de vues.
 
-![VOD Movie-add](_images/program/program_10.png)
+![VOD Movie-add](_images/program/program_10.png ':size=80%')
 
 1. <font color="red">**Poster**</font> : image d'affiche du film, affichée sur le terminal.
 
@@ -66,7 +66,7 @@ Ajouter/éditer/supprimer les films et lier les fichiers vidéo. Visualiser le p
 
 > Introduction
 
-![Vod Upload](_images/program/program_11.png)
+![Vod Upload](_images/program/program_11.png ':size=80%')
 
 Téléverser ou supprimer les fichiers vidéo. Le fichier doit respecter le standard Hooray : vidéo `HEVC/H.264/AV1`, audio `AAC/MP3/AC-3/E-AC-3/FLAC/DTS`, format <font color="red">OBLIGATOIREMENT</font> `.MP4`.
 
@@ -76,11 +76,11 @@ Cliquer sur `Choose File`, sélectionner la vidéo ; la page se rafraîchit et
 
 !> Après l'upload, aller dans `VOD Movie`, choisir le film puis cliquer sur l'icône de liaison pour associer le fichier.
 
-![Vod Upload](_images/program/program_12.png)
+![Vod Upload](_images/program/program_12.png ':size=80%')
 
 Cliquer sur `Add` pour ajouter une entrée.
 
-![Vod Upload](_images/program/program_13.png)
+![Vod Upload](_images/program/program_13.png ':size=80%')
 
 1. <font color="red">**ID**</font> : généré automatiquement, sert à l'ordre d'affichage (plus petit = plus haut dans l'app).
 

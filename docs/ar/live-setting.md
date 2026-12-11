@@ -2,7 +2,7 @@
 
 >مقدمة
 
-![Program Menu](_images/program/program_1.png)
+![Program Menu](_images/program/program_1.png ':size=40%')
 
 تسمح قائمة البرنامج للمسؤولين بإنشاء وتعديل وحذف إعدادات `Live` و `VOD`.
 
@@ -10,13 +10,13 @@
 
 >مقدمة
 
-![Live Category](_images/program/program_2.png)
+![Live Category](_images/program/program_2.png ':size=80%')
 
 في ميزة Live Category، يمكن للمسؤولين إنشاء وتعديل وحذف فئات مصادر القنوات المباشرة. من خلال إنشاء فئات مباشرة، يمكن للمسؤولين تنظيم مصادر القنوات المباشرة المقابلة بشكل أفضل وربطها بالفئات المعنية. يتيح ذلك للمشتركين البحث بشكل ملائم وتصنيف القنوات المباشرة التي يريدون مشاهدتها.
 
 يمكن للمسؤولين إنشاء فئات مباشرة جديدة بالنقر فوق زر `Add`. تحتاج كل فئة قناة إلى أن تكون مرتبطة بمصدر قناة مباشرة مقابل؛ يمكن لكل فئة قناة تحميل ملصق لتحديد اختلافها.
 
-![Live Category-Add](_images/program/program_3.png)
+![Live Category-Add](_images/program/program_3.png ':size=80%')
 
 1. <font color="red">**ID**</font>: يتم إنشاء `ID` تلقائيًا بواسطة النظام، كلما كان المعرف أصغر، كلما كان أعلى في الفئة المباشرة، يمكنك ضبط المعرف في صفحة التحرير لترتيب ترتيب الفئات المختلفة.
 
@@ -36,13 +36,13 @@
 
 >مقدمة
 
-![Live Channel](_images/program/program_4.png)
+![Live Channel](_images/program/program_4.png ':size=80%')
 
 في قسم "Live Channel"، يمكن للمسؤولين إضافة برامج مباشرة يدويًا أو دفعة إلى الصفحة، ثم إضافة برامج مباشرة، يمكن للمسؤولين تحرير وحذف البرامج المباشرة المحددة. وهو يدعم بث UDP(unicast)/RTP(unicast)/HTTP-TS/HTTP-FLV/RTMP/RTMPS/HLS/DASH وبروتوكولات رئيسية أخرى.
 
 يمكن للمسؤولين إنشاء قناة مباشرة جديدة بالنقر فوق زر `Add`.
 
-![Live Channel Add Detail](_images/program/program_5.png)
+![Live Channel Add Detail](_images/program/program_5.png ':size=80%')
 
 1. <font color="red"> **ID** </font>: يتم إنشاء هذا `ID` تلقائيًا بواسطة النظام ويمكن تحريره يدويًا. عند التحرير يدويًا، يجب ألا يتعارض مع `ID numbers` أخرى. هذا `ID` هو رقم تسلسل القناة المباشرة، وكلما انخفض `ID number`، كلما تم عرض القناة المباشرة في وقت سابق على صندوق الإعداد للبث المباشر.
 

@@ -2,7 +2,7 @@
 
 >Introducción
 
-![Video On Demand Menu](_images/program/program_6.png)
+![Video On Demand Menu](_images/program/program_6.png ':size=40%')
 
 El menú de "Video On Demand" permite a los administradores crear, modificar y eliminar las configuraciones de `VOD Type`, `VOD Movie` y `Video Upload`.
 
@@ -10,13 +10,13 @@ El menú de "Video On Demand" permite a los administradores crear, modificar y e
 
 >Introducción
 
-![Video On Demand Menu](_images/program/program_7.png)
+![Video On Demand Menu](_images/program/program_7.png ':size=80%')
 
 En la función `VOD Type`, los administradores pueden crear, modificar y eliminar categorías para las películas. Al crear categorías de VOD, los administradores organizan mejor y asocian las películas correspondientes con sus categorías. Esto permite a los suscriptores buscar y filtrar las películas que desean ver de forma más cómoda.
 
 Los administradores pueden crear una nueva `VOD category` haciendo clic en el botón `Add`.
 
-![VOD Type Detail](_images/program/program_8.png)
+![VOD Type Detail](_images/program/program_8.png ':size=80%')
 
 1. <font color="red">**ID**</font>: Este `ID` se genera automáticamente por el sistema y puede editarse manualmente. Al editar manualmente, no debe entrar en conflicto con otros ID. Este `ID` es el número de secuencia de la categoría VOD; cuanto menor sea el número, antes se mostrará la categoría VOD en el decodificador (set-top box).
 
@@ -26,11 +26,11 @@ Los administradores pueden crear una nueva `VOD category` haciendo clic en el bo
 
 >Introducción
 
-![VOD Movie](_images/program/program_9.png)
+![VOD Movie](_images/program/program_9.png ':size=80%')
 
 En el menú `VOD Movie`, el administrador puede agregar, editar y eliminar información de películas, y vincular archivos de película a las entradas correspondientes. Después de agregar la información de una película, el administrador podrá ver la nueva carátula (poster) y la información correspondiente en el menú `VOD Movie`, así como la cantidad de veces que la película ha sido reproducida bajo demanda.
 
-![VOD Movie-add](_images/program/program_10.png)
+![VOD Movie-add](_images/program/program_10.png ':size=80%')
 
 Los administradores pueden crear una nueva `movie` haciendo clic en el botón `Add`.
 
@@ -70,7 +70,7 @@ Los administradores pueden crear una nueva `movie` haciendo clic en el botón `A
 
 >Introducción
 
-![Vod Upload](_images/program/program_11.png)
+![Vod Upload](_images/program/program_11.png ':size=80%')
 
 En la página Video Upload, el administrador puede subir y eliminar archivos de película; el formato del archivo debe cumplir el estándar de Hooray VOD. El formato de vídeo admite codificación `HEVC/H.264/AV1`; el audio admite `AAC/MP3/AC-3/E-AC-3/FLAC/DTS`. El formato de archivo subido <font color="red">MUST BE</font> `.MP4`.
 
@@ -80,11 +80,11 @@ Al hacer clic en `Choose File` se abrirá la ventana de selección; seleccione e
 
 !> Después de subir el archivo de la película, haga clic en `VOD Movie` para ir a la lista de información de películas, seleccione la película correspondiente y haga clic en el icono para vincular la película con el archivo subido.
 
-![Vod Upload](_images/program/program_12.png)
+![Vod Upload](_images/program/program_12.png ':size=80%')
 
 Haga clic en el botón `Add` para ir a la página de Añadir.
 
-![Vod Upload](_images/program/program_13.png)
+![Vod Upload](_images/program/program_13.png ':size=80%')
 
 1. <font color="red">**ID**</font>: El `ID` se genera automáticamente por el sistema IPTV; el número generado se utiliza para el orden de visualización de los archivos; cuanto menor sea el número, más adelante se mostrará el archivo en la APP.
 

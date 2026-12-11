@@ -2,7 +2,7 @@
 
 >Introducción
 
-![Menú de Programa](_images/program/program_1.png)
+![Menú de Programa](_images/program/program_1.png ':size=40%')
 
 El menú de programas permite a los administradores crear, modificar y eliminar configuraciones de `Live` y `VOD`.
 
@@ -10,13 +10,13 @@ El menú de programas permite a los administradores crear, modificar y eliminar 
 
 >Introducción
 
-![Paquete en Vivo](_images/program/program_2.png)
+![Paquete en Vivo](_images/program/program_2.png ':size=80%')
 
 En la función de Categoría en Vivo, los administradores pueden crear, modificar y eliminar categorías para las fuentes de canales en vivo. Al crear categorías, se facilita la organización y asociación de las fuentes con sus categorías correspondientes, permitiendo a los suscriptores buscar y clasificar los canales en vivo que desean ver.
 
 Los administradores pueden crear nuevas categorías en vivo haciendo clic en el botón `Add`. Cada categoría debe asociarse a una fuente de canal en vivo; cada categoría puede subir un póster distintivo.
 
-![Live Category-Add](_images/program/program_3.png)
+![Live Category-Add](_images/program/program_3.png ':size=80%')
 
 1. <font color="red">**ID**</font>: El `ID` se genera automáticamente por el sistema; cuanto menor sea el `ID`, más arriba se mostrará la categoría en la lista. Puede ajustar el `ID` en la página de edición para ordenar las categorías.
 
@@ -36,13 +36,13 @@ Los administradores pueden crear nuevas categorías en vivo haciendo clic en el 
 
 >Introducción
 
-![Canal en Vivo](_images/program/program_4.png)
+![Canal en Vivo](_images/program/program_4.png ':size=80%')
 
 En la sección "Live Channel", los administradores pueden añadir manualmente o en lote programas en vivo. Tras añadirlos, pueden editar y eliminar programas específicos. Se admiten protocolos comunes: UDP(unicast)/RTP(unicast)/HTTP-TS/HTTP-FLV/RTMP/RTMPS/HLS/DASH, entre otros.
 
 Los administradores pueden crear un nuevo canal en vivo haciendo clic en el botón `Add`.
 
-![Live Channel Add Detail](_images/program/program_5.png)
+![Live Channel Add Detail](_images/program/program_5.png ':size=80%')
 
 1. <font color="red">**ID**</font>: Este `ID` se genera automáticamente por el sistema y puede editarse manualmente. Al editar manualmente no debe entrar en conflicto con otros `ID`. Este `ID` es el número de orden del canal; cuanto menor sea, antes se mostrará en el decodificador.
 

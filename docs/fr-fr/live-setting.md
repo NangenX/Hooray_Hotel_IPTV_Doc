@@ -2,7 +2,7 @@
 
 > Introduction
 
-![Program Menu](_images/program/program_1.png)
+![Program Menu](_images/program/program_1.png ':size=40%')
 
 Le menu Program permet de créer, modifier et supprimer les réglages `Live` et `VOD`.
 
@@ -10,11 +10,11 @@ Le menu Program permet de créer, modifier et supprimer les réglages `Live` et 
 
 > Introduction
 
-![Live Category](_images/program/program_2.png)
+![Live Category](_images/program/program_2.png ':size=80%')
 
 Créer/éditer/supprimer les catégories de chaînes live pour organiser les sources par groupe. Chaque catégorie associe des chaînes live et peut avoir son poster.
 
-![Live Category-Add](_images/program/program_3.png)
+![Live Category-Add](_images/program/program_3.png ':size=80%')
 
 1. <font color="red">**ID**</font> : généré automatiquement (plus petit = affichage plus haut). Modifiable pour réordonner.
 
@@ -34,11 +34,11 @@ Créer/éditer/supprimer les catégories de chaînes live pour organiser les sou
 
 > Introduction
 
-![Live Channel](_images/program/program_4.png)
+![Live Channel](_images/program/program_4.png ':size=80%')
 
 Ajouter en manuel ou en lot des chaînes live, puis éditer/supprimer. Protocoles supportés : UDP/RTP unicast, HTTP-TS/FLV, RTMP/RTMPS, HLS, DASH, etc.
 
-![Live Channel Add Detail](_images/program/program_5.png)
+![Live Channel Add Detail](_images/program/program_5.png ':size=80%')
 
 1. <font color="red"> **ID** </font> : généré automatiquement, modifiable sans dupliquer un autre ID (ordre d'affichage des chaînes).
 

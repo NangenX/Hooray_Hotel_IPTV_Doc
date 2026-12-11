@@ -2,7 +2,7 @@
 
 >مقدمة
 
-![Video On Demand Menu](_images/program/program_6.png)
+![Video On Demand Menu](_images/program/program_6.png ':size=40%')
 
 يسمح `Video On Demand` للمسؤولين بإنشاء وتعديل وحذف إعدادات `VOD Type` و `VOD Movie` و `Video Upload`.
 
@@ -10,13 +10,13 @@
 
 >مقدمة
 
-![Video On Demand Menu](_images/program/program_7.png)
+![Video On Demand Menu](_images/program/program_7.png ':size=80%')
 
 في ميزة `VOD Type`، يمكن للمسؤولين إنشاء وتعديل وحذف فئات الأفلام. من خلال إنشاء فئات VOD، يمكن للمسؤولين تنظيم الأفلام المقابلة بشكل أفضل وربطها بالفئات المعنية. يتيح ذلك للمشتركين البحث بشكل ملائم وتصنيف الأفلام التي يريدون مشاهدتها.
 
 يمكن للمسؤولين إنشاء `VOD category` جديدة بالنقر فوق زر `Add`. 
 
-![VOD Type Detail](_images/program/program_8.png)
+![VOD Type Detail](_images/program/program_8.png ':size=80%')
 
 1. <font color="red">**ID**</font>: يتم إنشاء هذا `ID` تلقائيًا بواسطة النظام ويمكن تحريره يدويًا. عند التحرير يدويًا، يجب ألا يتعارض مع معرف آخر. هذا `ID` هو رقم تسلسل فئة VOD، وكلما انخفض رقم المعرف، كلما تم عرض فئة VOD في وقت سابق على صندوق الإعداد لقائمة VOD.
 
@@ -26,11 +26,11 @@
 
 >مقدمة
 
-![VOD Movie](_images/program/program_9.png)
+![VOD Movie](_images/program/program_9.png ':size=80%')
 
 يمكن للمسؤول إضافة وتحرير وحذف معلومات الفيلم وربط ملفات الفيلم بالأفلام المقابلة في قائمة `VOD Movie`. بعد إضافة معلومات الفيلم، يمكن للمسؤول عرض ملصق الفيلم الجديد والمعلومات المقابلة في قائمة `VOD Movie`، ويمكن للمسؤول أيضًا عرض عدد المرات التي تم فيها طلب الفيلم الجديد.
 
-![VOD Movie-add](_images/program/program_10.png)
+![VOD Movie-add](_images/program/program_10.png ':size=80%')
 
 يمكن للمسؤولين إنشاء `movie` جديد بالنقر فوق زر `Add`. 
 
@@ -70,7 +70,7 @@
 
 >مقدمة
 
-![Vod Upload](_images/program/program_11.png)
+![Vod Upload](_images/program/program_11.png ':size=80%')
 
 في صفحة Video Upload، يمكن للمسؤول تحميل وحذف ملفات الأفلام، يجب أن يتوافق تنسيق ملف الفيلم مع معيار Hooray VOD. تنسيق ترميز فيديو ملف الفيلم هو `HEVC/H.264/AV1`، ترميز الصوت هو `AAC/MP3/AC-3/E-AC-3/FLAC/DTS`، تنسيق ملف الفيلم المحمل <font color="red">يجب أن يكون</font> `.MP4`.
 
@@ -80,11 +80,11 @@
 
 !> بعد تحميل ملف الفيلم، انقر فوق `VOD Movie` للانتقال إلى قائمة معلومات الفيلم، حدد معلومات الفيلم المقابلة وانقر فوق الأيقونة لربط الفيلم بالملف المحمل.
 
-![Vod Upload](_images/program/program_12.png)
+![Vod Upload](_images/program/program_12.png ':size=80%')
 
 انقر فوق زر `Add` للانتقال إلى صفحة الإضافة
 
-![Vod Upload](_images/program/program_13.png)
+![Vod Upload](_images/program/program_13.png ':size=80%')
 
 1. <font color="red">**ID**</font>: يتم إنشاء `ID` تلقائيًا بواسطة نظام IPTV، يتم استخدام رقم المعرف المُنشأ لفرز عرض ملف الفيلم، كلما كان الرقم أصغر، يتم عرض الملف في التطبيق في المقدمة.
 
