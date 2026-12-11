@@ -71,41 +71,9 @@
 
 ## Food Type
 
->مقدمة
+>Introduction
 
-![Food Type](_images/custom/custom_4.png)
-
-في `Food Type`، ينشئ المسؤولون فئات لأنواع الطعام المختلفة. لتسهيل التمييز بين الأطعمة المختلفة.
-
-اضغط على زر `Add` لإنشاء نوع طعام جديد
-
-![Food Type - Add](_images/custom/custom_5.png)
-
-<font color="red">**ID**</font> في `ID`، يتم إدارة المعرفات وإنشاؤها بواسطة النظام. لا يحتاج إلى التعبئة.
-
-<font color="red">**Name**</font> في `Name`، أدخل الاسم المستخدم لتحديد نوع الطعام هذا
-
-## Food
-
->مقدمة
-
-![Food](_images/custom/custom_6.png)
-
-في قائمة `Food`، تعرض هذه الصفحة جميع معلومات الطعام القابلة للحجز، بما في ذلك الصور والأسماء والأسعار والفئات والأوصاف وعدد الحجوزات. يمكن للمسؤولين إضافة وتحرير وحذف معلومات حجز الطعام المحددة.
-
-اضغط على زر `Add` لإنشاء معلومات طعام قابلة للحجز جديدة.
-
-![Food - Add](_images/custom/custom_7.png)
-
-<font color="red">**Image**</font> في `Image`، يقوم المسؤول بتحميل صورة الطعام المقابل للبيع، تنسيق الصورة يدعم PNG، JPG.
-
-<font color="red">**Name**</font> في `Name`، أدخل الاسم المستخدم لتحديد الطعام
-
-<font color="red">**Price($)**</font> في `Prices`، يحدد المسؤول سعر حجز هذا الطعام
-
-<font color="red">**Food Type**</font> في `Food Type`، حدد نوع الطعام الذي ينتمي إليه الطعام.
-
-<font color="red">**Description**</font> في `Description`، يُستخدم الوصف لتقديم معلومات الطعام، والتي سيتم عرضها على جهاز المستخدم.
+يُضبط `Food Type` و `Food` من قائمة `Hotel Service`. راجع `Hotel Service Setting`.
 
 ## Scenery
 

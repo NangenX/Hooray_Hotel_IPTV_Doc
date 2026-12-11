@@ -44,11 +44,49 @@ Gérer les services commandables en chambre (ajout, édition, suppression).
 
 <font color="red">**Description**</font> : détails du service.
 
-## Order Status
+## Requests
 
 > Introduction
 
-![Order Status](_images/hotel/hotel_7.png ':size=40%')
+![Requests](_images/hotel/hotel_7.png ':size=40%')
 <!-- 📷 截图待补充 -->
 
 Vue des commandes envoyées depuis les terminaux. Actions : `receive` pour accepter, `delete` pour annuler, puis `finish` pour clôturer une fois le service rendu.
+
+## Food Type
+
+> Introduction
+
+![Food Type](_images/food/food_7.png)
+
+Créer des catégories d'aliments pour distinguer les menus.
+
+Cliquez sur `Add` pour ajouter une catégorie.
+
+![Food Type - Add](_images/food/food_8.png)
+
+<font color="red">**ID**</font> : généré par le système.
+
+<font color="red">**Name**</font> : nom de la catégorie.
+
+## Food
+
+> Introduction
+
+![Food](_images/food/food_9.png)
+
+Liste des plats réservables (image, nom, prix, catégorie, description, nombre de réservations). Ajout, édition, suppression possibles.
+
+Cliquez sur `Add` pour ajouter un plat.
+
+![Food - Add](_images/food/food_10.png)
+
+<font color="red">**Image**</font> : téléverser l'image (PNG/JPG) du plat.
+
+<font color="red">**Name**</font> : nom affiché.
+
+<font color="red">**Price($)**</font> : prix du plat.
+
+<font color="red">**Food Type**</font> : catégorie du plat.
+
+<font color="red">**Description**</font> : description visible côté client.

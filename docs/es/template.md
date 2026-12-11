@@ -27,17 +27,8 @@ La plantilla activa se marca con la etiqueta `Applying...` bajo su nombre.
 
 En `Lista de plantillas`, los administradores pueden ver, crear, editar y eliminar plantillas.
 
-Pulse el botón `Añadir` para crear una nueva plantilla.
+Pulse el botón `Añadir` para abrir el editor de plantillas y crear una nueva. En el editor, introduzca un `Nombre` y guarde: el `ID`, el `Tipo` y la `Versión` los genera y gestiona el sistema, por lo que no existe un formulario aparte.
 
-<!-- 📷 Captura pendiente: añadir/editar plantilla -->
-
-1. <font color="red">**ID**</font>: El `ID` lo genera automáticamente el sistema. No es necesario rellenarlo.
-
-2. <font color="red">**Nombre**</font>: En `Nombre`, introduzca el nombre utilizado para identificar esta plantilla.
-
-3. <font color="red">**Tipo**</font>: En `Tipo`, seleccione el tipo de la plantilla.
-
-4. <font color="red">**Versión**</font>: En `Versión`, el número de versión de la plantilla. Lo gestiona automáticamente el sistema cuando se actualiza la plantilla.
 
 ### Editor de plantillas
 

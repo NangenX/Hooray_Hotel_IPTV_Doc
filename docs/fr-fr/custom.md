@@ -71,41 +71,9 @@ Le menu est contrôlé par quatre étiquettes d'autorisation : `welcome_word` (c
 
 ## Food Type
 
-> Introduction
+>Introduction
 
-![Food Type](_images/custom/custom_4.png)
-
-Créer des catégories d'aliments pour distinguer les menus.
-
-Cliquez sur `Add` pour ajouter une catégorie.
-
-![Food Type - Add](_images/custom/custom_5.png)
-
-<font color="red">**ID**</font> : généré par le système.
-
-<font color="red">**Name**</font> : nom de la catégorie.
-
-## Food
-
-> Introduction
-
-![Food](_images/custom/custom_6.png)
-
-Liste des plats réservables (image, nom, prix, catégorie, description, nombre de réservations). Ajout, édition, suppression possibles.
-
-Cliquez sur `Add` pour ajouter un plat.
-
-![Food - Add](_images/custom/custom_7.png)
-
-<font color="red">**Image**</font> : téléverser l'image (PNG/JPG) du plat.
-
-<font color="red">**Name**</font> : nom affiché.
-
-<font color="red">**Price($)**</font> : prix du plat.
-
-<font color="red">**Food Type**</font> : catégorie du plat.
-
-<font color="red">**Description**</font> : description visible côté client.
+`Food Type` et `Food` se configurent dans le menu `Hotel Service`. Voir `Hotel Service Setting`.
 
 ## Scenery
 

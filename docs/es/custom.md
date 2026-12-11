@@ -71,41 +71,9 @@ El menú se controla con cuatro etiquetas de permiso: `welcome_word` (ver), `wel
 
 ## Tipo de Comida
 
->Introducción
+>Introduction
 
-![Tipo de Comida](_images/custom/custom_4.png)
-
-En `Food Type`, los administradores crean categorías para diferentes tipos de comida. Esto facilita la distinción entre diferentes alimentos.
-
-Presione el botón `Add` para crear un nuevo tipo de comida
-
-![Tipo de Comida - Agregar](_images/custom/custom_5.png)
-
-<font color="red">**ID**</font>: En `ID`, los ID se administran y generan automáticamente por el sistema. No es necesario completarlos.
-
-<font color="red">**Name**</font>: En `Name`, ingrese el nombre utilizado para identificar este tipo de comida.
-
-## Comida
-
->Introducción
-
-![Comida](_images/custom/custom_6.png)
-
-En el menú `Food`, esta página muestra toda la información de comida reservable, incluyendo imágenes, nombres, precios, categorías, descripciones y el número de reservas. Los administradores pueden agregar, editar y eliminar la información de comida de reserva especificada.
-
-Presione el botón `Add` para crear nueva información de comida reservable.
-
-![Comida - Agregar](_images/custom/custom_7.png)
-
-<font color="red">**Imagen**</font>: En `Imagen`, el administrador carga la imagen de la comida de venta correspondiente. El formato de imagen admite PNG y JPG.
-
-<font color="red">**Name**</font>: En `Name`, ingrese el nombre utilizado para identificar la comida.
-
-<font color="red">**Price($)**</font>: En `Prices`, el administrador establece el precio de esta reserva de comida.
-
-<font color="red">**Food Type**</font>: En `Food Type`, seleccione el tipo de comida al que pertenece la comida.
-
-<font color="red">**Description**</font>: En `Description`, la descripción se utiliza para presentar la información de la comida, que se mostrará en el terminal del usuario.
+`Food Type` y `Food` se configuran en el menú `Hotel Service`. Consulte `Hotel Service Setting`.
 
 ## Escenario
 

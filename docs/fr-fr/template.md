@@ -27,17 +27,8 @@ Le modèle actif est signalé par l'étiquette `Applying...` sous son nom.
 
 Dans `Liste des modèles`, les administrateurs peuvent consulter, créer, modifier et supprimer des modèles.
 
-Appuyez sur le bouton `Ajouter` pour créer un nouveau modèle.
+Appuyez sur le bouton `Ajouter` pour ouvrir l'éditeur de modèles et en créer un nouveau. Dans l'éditeur, saisissez un `Nom` puis enregistrez : l'`ID`, le `Type` et la `Version` sont générés et gérés par le système, il n'y a donc pas de formulaire séparé.
 
-<!-- 📷 Capture à compléter : ajout/modification d'un modèle -->
-
-1. <font color="red">**ID**</font> : L'`ID` est généré automatiquement par le système. Il n'est pas nécessaire de le remplir.
-
-2. <font color="red">**Nom**</font> : Dans `Nom`, saisissez le nom permettant d'identifier ce modèle.
-
-3. <font color="red">**Type**</font> : Dans `Type`, sélectionnez le type du modèle.
-
-4. <font color="red">**Version**</font> : Dans `Version`, le numéro de version du modèle. Il est géré automatiquement par le système lors de la mise à jour du modèle.
 
 ### Éditeur de modèles
 

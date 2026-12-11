@@ -48,11 +48,49 @@ Presione el botón `Add` para crear el nuevo servicio para pedidos en línea.
 
 <font color="red">**Description**</font>: En `Description` se usa para describir información específica y detalles sobre este servicio del hotel.
 
-## Estado de Pedidos
+## Solicitudes
 
 >Introducción
 
-![Estado de Pedidos](_images/hotel/hotel_7.png ':size=40%') 
+![Solicitudes](_images/hotel/hotel_7.png ':size=40%') 
 <!-- 📷 截图待补充 -->
 
 En esta página, el administrador puede ver los detalles del pedido de artículos enviado por el suscriptor desde el terminal. Cuando el administrador recibe el pedido del suscriptor, puede `receive` el pedido usando el botón RECEIVE o `cancel` el pedido del suscriptor usando el botón DELETE. Después de aceptar el pedido del suscriptor, cuando el pedido se complete, el administrador puede hacer clic en el botón Finish nuevamente para `complete` todo el proceso del pedido.
+
+## Tipo de Comida
+
+>Introducción
+
+![Tipo de Comida](_images/food/food_7.png)
+
+En `Food Type`, los administradores crean categorías para diferentes tipos de comida. Esto facilita la distinción entre diferentes alimentos.
+
+Presione el botón `Add` para crear un nuevo tipo de comida
+
+![Tipo de Comida - Agregar](_images/food/food_8.png)
+
+<font color="red">**ID**</font>: En `ID`, los ID se administran y generan automáticamente por el sistema. No es necesario completarlos.
+
+<font color="red">**Name**</font>: En `Name`, ingrese el nombre utilizado para identificar este tipo de comida.
+
+## Comida
+
+>Introducción
+
+![Comida](_images/food/food_9.png)
+
+En el menú `Food`, esta página muestra toda la información de comida reservable, incluyendo imágenes, nombres, precios, categorías, descripciones y el número de reservas. Los administradores pueden agregar, editar y eliminar la información de comida de reserva especificada.
+
+Presione el botón `Add` para crear nueva información de comida reservable.
+
+![Comida - Agregar](_images/food/food_10.png)
+
+<font color="red">**Imagen**</font>: En `Imagen`, el administrador carga la imagen de la comida de venta correspondiente. El formato de imagen admite PNG y JPG.
+
+<font color="red">**Name**</font>: En `Name`, ingrese el nombre utilizado para identificar la comida.
+
+<font color="red">**Price($)**</font>: En `Prices`, el administrador establece el precio de esta reserva de comida.
+
+<font color="red">**Food Type**</font>: En `Food Type`, seleccione el tipo de comida al que pertenece la comida.
+
+<font color="red">**Description**</font>: En `Description`, la descripción se utiliza para presentar la información de la comida, que se mostrará en el terminal del usuario.
