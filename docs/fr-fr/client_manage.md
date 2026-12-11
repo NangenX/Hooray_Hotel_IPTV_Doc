@@ -2,7 +2,7 @@
 
 > Introduction
 
-![Client Menu](_images/client/client_1.png)
+![Client Menu](_images/client/client_1.png ':size=40%')
 
 Dans le `Client Menu`, l'administrateur configure les informations d'équipement via `Room Category`, `Client Information` et `Client Status`, puis gère les arrivées/départs des clients.
 

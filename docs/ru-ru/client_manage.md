@@ -2,7 +2,7 @@
 
 > Введение
 
-![Client Menu](/_images/client/client_1.png)
+![Client Menu](/_images/client/client_1.png ':size=40%')
 
 В `Client Menu` администратор настраивает информацию об оборудовании в `Room Category`, `Client Information` и `Client Status`, а также выполняет заселение/выезд гостей.
 

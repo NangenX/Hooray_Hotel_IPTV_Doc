@@ -2,7 +2,7 @@
 
 >Introduction
 
-![Client Menu](_images/client/client_1.png)
+![Client Menu](_images/client/client_1.png ':size=40%')
 
 In `Client Menu`, the administrator needs to configure the corresponding equipment information in `Room Category`, `Client Information` and `Client Status` and operate the check-in and check-out of visitors.
 

@@ -2,7 +2,7 @@
 
 >مقدمة
 
-![Client Menu](_images/client/client_1.png)
+![Client Menu](_images/client/client_1.png ':size=40%')
 
 في `Client Menu`، يحتاج المسؤول إلى تكوين معلومات المعدات المقابلة في `Room Category` و `Client Information` و `Client Status` وإجراء عمليات تسجيل الدخول والخروج للزوار.
 
