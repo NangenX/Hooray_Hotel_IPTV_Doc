@@ -48,20 +48,9 @@ Cliquez sur `Add` pour créer un message Email.
 
 ## Arrière-plan vidéo
 
-> Introduction
+>Introduction
 
-![Advertisement-Video Background-1 ](_images/ads/ads_6.png)
-
-Dans `Video Background`, activez la fonction puis importez un fichier MP4 (vidéo H.264, audio AAC). Les terminaux téléchargent et lisent automatiquement la vidéo en fond.
-
-Cliquez sur `Add` pour créer un nouvel arrière-plan vidéo.
-
-![Advertisement-Video Background-1 ](_images/ads/ads_7.png)
-
-<font color="red">**Video**</font> : choisir le fichier MP4 conforme (H.264/AAC).
-<font color="red">**Clients**</font> : sélectionner le groupe ou le terminal concerné.
-
-<font color="red">**Description**</font> : décrire l'opération ou le média.
+L'arrière-plan vidéo se configure dans le menu `Custom`, à côté de `Welcome Words` et `Scenery`. Voir `Custom Setting` -> `Video Background`.
 
 ## Matériels publicitaires
 

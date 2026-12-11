@@ -50,19 +50,7 @@ Press `Add` button to create the `Email Message`
 
 >Introduction
 
-![Advertisement-Video Background-1 ](_images/ads/ads_6.png) 
-
-In the `Video Background` menu, administrators can manage and control the video background. After enabling the video background feature in the setting, upload the MP4 video format file to be displayed in this menu, and the terminal device will automatically download and play the video file.
-
-Press `Add` button to create the `Email Message`
-
-![Advertisement-Video Background-1 ](_images/ads/ads_7.png)
-
-<font color="red">**Video**</font>: Select the MP4 video format file you want to upload at Video, MP4 file needs to meet the video format H.264, audio format AAC.
-<font color="red">**Clients**</font>: In `Clients`, select a group or specify a device to display the video background.
-
-<font color="red">**Description**</font>: Describe the details of this video background opreation.
-
+The video background is configured in the `Custom` menu, next to `Welcome Words` and `Scenery`. See `Custom Setting` -> `Video Background` for the steps.
 
 ## Ads Material
 

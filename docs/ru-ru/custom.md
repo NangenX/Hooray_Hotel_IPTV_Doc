@@ -123,4 +123,20 @@ Upload the preview image and title information of the general introduction in th
 
 ![Scenery - Add2](/_images/custom/custom_10.png ':size=40%') ![Scenery - Add3](/_images/custom/custom_11.png ':size=40%')
 
+## Видеофон
 
+> Введение
+
+![Video Background](_images/custom/custom_12.png)
+
+В меню `Video Background` администратор управляет видеозаставкой. После включения функции загрузите MP4 (видео H.264, аудио AAC); терминалы автоматически скачивают и воспроизводят ролик.
+
+Нажмите `Add`, чтобы добавить видеофон.
+
+![Video Background - Add](_images/custom/custom_13.png)
+
+<font color="red">**Video**</font>: выберите MP4-файл (H.264/AAC).
+
+<font color="red">**Clients**</font>: выберите группу или устройство, где показывать видеофон.
+
+<font color="red">**Description**</font>: опишите настройку видеофона.

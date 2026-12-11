@@ -50,18 +50,7 @@ Presione `Add` para crear `Email Message`.
 
 >Introduction
 
-![Advertisement-Video Background-1 ](_images/ads/ads_6.png)
-
-En el menú `Video Background`, los administradores pueden gestionar y controlar el fondo de video. Tras habilitar esta función, suba un archivo de video en formato MP4 para mostrarse en este menú; el dispositivo terminal descargará y reproducirá automáticamente el archivo.
-
-Presione `Add` para crear el `Email Message`.
-
-![Advertisement-Video Background-1 ](_images/ads/ads_7.png)
-
-<font color="red">**Video**</font>: Seleccione el archivo MP4 que desea subir; el archivo debe cumplir el formato de video H.264 y audio AAC.
-<font color="red">**Clients**</font>: En `Clients`, seleccione un grupo o especifique un dispositivo para mostrar el fondo de video.
-
-<font color="red">**Description**</font>: Describa los detalles de esta operación de fondo de video.
+El fondo de video se configura en el menú `Custom`, junto a `Welcome Words` y `Scenery`. Consulte `Custom Setting` -> `Video Background`.
 
 ## Material publicitario
 

@@ -48,21 +48,9 @@
 
 ## Видеофон
 
-> Введение
+>Introduction
 
-![Advertisement-Video Background-1 ](_images/ads/ads_6.png)
-
-В меню `Video Background` администратор управляет видеозаставкой. После включения функции загрузите MP4 (видео H.264, аудио AAC); терминалы автоматически скачивают и воспроизводят ролик.
-
-Нажмите `Add`, чтобы добавить видеофон.
-
-![Advertisement-Video Background-1 ](_images/ads/ads_7.png)
-
-<font color="red">**Video**</font>: выберите MP4-файл (H.264/AAC).
-
-<font color="red">**Clients**</font>: выберите группу или устройство, где показывать видеофон.
-
-<font color="red">**Description**</font>: опишите настройку видеофона.
+Видеофон настраивается в меню `Custom` рядом с `Welcome Words` и `Scenery`. См. `Custom Setting` -> `Video Background`.
 
 ## Рекламные материалы
 

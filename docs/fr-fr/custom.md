@@ -123,3 +123,19 @@ Téléversez l'image d'aperçu et le titre, puis soumettez. Ajoutez ensuite des 
 
 ![Scenery - Add2](_images/custom/custom_10.png ':size=40%') ![Scenery - Add3](_images/custom/custom_11.png ':size=40%')
 
+## Arrière-plan vidéo
+
+> Introduction
+
+![Video Background](_images/custom/custom_12.png)
+
+Dans `Video Background`, activez la fonction puis importez un fichier MP4 (vidéo H.264, audio AAC). Les terminaux téléchargent et lisent automatiquement la vidéo en fond.
+
+Cliquez sur `Add` pour créer un nouvel arrière-plan vidéo.
+
+![Video Background - Add](_images/custom/custom_13.png)
+
+<font color="red">**Video**</font> : choisir le fichier MP4 conforme (H.264/AAC).
+<font color="red">**Clients**</font> : sélectionner le groupe ou le terminal concerné.
+
+<font color="red">**Description**</font> : décrire l'opération ou le média.

@@ -122,3 +122,20 @@ Presione el botón `Add` para crear nueva información
 Cargue la imagen de vista previa e información del título de la introducción general en esta capa. Después de completar la operación, haga clic en el botón Enviar para enviar. Después del envío, comience a agregar imágenes y información detalladas. Haga clic en el icono más para acceder a la página de configuración detallada. En esta página, puede cargar imágenes correspondientes y agregar información de texto.
 
 ![Escenario - Agregar2](_images/custom/custom_10.png ':size=40%') ![Escenario - Agregar3](_images/custom/custom_11.png ':size=40%')
+
+## Fondo de video
+
+>Introduction
+
+![Video Background](_images/custom/custom_12.png)
+
+En el menú `Video Background`, los administradores pueden gestionar y controlar el fondo de video. Tras habilitar esta función, suba un archivo de video en formato MP4 para mostrarse en este menú; el dispositivo terminal descargará y reproducirá automáticamente el archivo.
+
+Presione `Add` para crear el `Video Background`.
+
+![Video Background - Add](_images/custom/custom_13.png)
+
+<font color="red">**Video**</font>: Seleccione el archivo MP4 que desea subir; el archivo debe cumplir el formato de video H.264 y audio AAC.
+<font color="red">**Clients**</font>: En `Clients`, seleccione un grupo o especifique un dispositivo para mostrar el fondo de video.
+
+<font color="red">**Description**</font>: Describa los detalles de esta operación de fondo de video.

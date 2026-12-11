@@ -48,21 +48,9 @@
 
 ## Video Background 
 
->مقدمة
+>Introduction
 
-![Advertisement-Video Background-1 ](_images/ads/ads_6.png) 
-
-في قائمة `Video Background`، يمكن للمسؤولين إدارة والتحكم في خلفية الفيديو. بعد تمكين ميزة خلفية الفيديو في الإعدادات، قم بتحميل ملف بتنسيق MP4 ليتم عرضه في هذه القائمة، وسيقوم الجهاز الطرفي تلقائيًا بتنزيل وتشغيل ملف الفيديو.
-
-اضغط على زر `Add` لإنشاء `Email Message`
-
-![Advertisement-Video Background-1 ](_images/ads/ads_7.png)
-
-<font color="red">**Video**</font>: حدد ملف بتنسيق فيديو MP4 الذي تريد تحميله في `Video`، يجب أن يلبي ملف MP4 تنسيق الفيديو H.264، وتنسيق الصوت AAC.
-<font color="red">**Clients**</font>: في `Clients`، حدد مجموعة أو حدد جهازًا لعرض خلفية الفيديو.
-
-<font color="red">**Description**</font>: صف تفاصيل عملية خلفية الفيديو هذه.
-
+تُضبط خلفية الفيديو من قائمة `Custom` بجانب `Welcome Words` و `Scenery`. راجع `Custom Setting` -> `Video Background`.
 
 ## Ads Material
 
