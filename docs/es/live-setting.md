@@ -6,17 +6,17 @@
 
 El menú de programas permite a los administradores crear, modificar y eliminar configuraciones de `Live` y `VOD`.
 
-## Paquetes en Vivo
+## Categoría en Vivo
 
 >Introducción
 
 ![Paquete en Vivo](_images/program/program_2.png)
 
-En la función de Paquetes en Vivo, los administradores pueden crear, modificar y eliminar categorías para las fuentes de canales en vivo. Al crear categorías, se facilita la organización y asociación de las fuentes con sus categorías correspondientes, permitiendo a los suscriptores buscar y clasificar los canales en vivo que desean ver.
+En la función de Categoría en Vivo, los administradores pueden crear, modificar y eliminar categorías para las fuentes de canales en vivo. Al crear categorías, se facilita la organización y asociación de las fuentes con sus categorías correspondientes, permitiendo a los suscriptores buscar y clasificar los canales en vivo que desean ver.
 
 Los administradores pueden crear nuevas categorías en vivo haciendo clic en el botón `Add`. Cada categoría debe asociarse a una fuente de canal en vivo; cada categoría puede subir un póster distintivo.
 
-![Live Package-Add](_images/program/program_3.png)
+![Live Category-Add](_images/program/program_3.png)
 
 1. <font color="red">**ID**</font>: El `ID` se genera automáticamente por el sistema; cuanto menor sea el `ID`, más arriba se mostrará la categoría en la lista. Puede ajustar el `ID` en la página de edición para ordenar las categorías.
 
@@ -26,19 +26,19 @@ Los administradores pueden crear nuevas categorías en vivo haciendo clic en el 
 
 4. <font color="red">**Image**</font>: Subiendo la `image` correspondiente a la categoría, ésta se mostrará en el menú de categorías en el decodificador.
 
-!>  **Warning: Live Package upload image size should 300x210**
+!>  **Warning: Live Category upload image size should 300x210**
 
 5. <font color="red">**Live Program Select**</font>: Para `select` el programa en vivo correspondiente a la categoría, el administrador debe seleccionar los programas que se mostrarán bajo esa categoría en el menú del terminal.
 
 6. <font color="red">**STB Select**</font>: El administrador selecciona los dispositivos en la lista; solo los dispositivos seleccionados podrán mostrar esta categoría en vivo.
 
-## Programa en Vivo
+## Canal en Vivo
 
 >Introducción
 
-![Programa en Vivo](_images/program/program_4.png)
+![Canal en Vivo](_images/program/program_4.png)
 
-En la sección "Live Program", los administradores pueden añadir manualmente o en lote programas en vivo. Tras añadirlos, pueden editar y eliminar programas específicos. Se admiten protocolos comunes: UDP(unicast)/RTP(unicast)/HTTP-TS/HTTP-FLV/RTMP/RTMPS/HLS/DASH, entre otros.
+En la sección "Live Channel", los administradores pueden añadir manualmente o en lote programas en vivo. Tras añadirlos, pueden editar y eliminar programas específicos. Se admiten protocolos comunes: UDP(unicast)/RTP(unicast)/HTTP-TS/HTTP-FLV/RTMP/RTMPS/HLS/DASH, entre otros.
 
 Los administradores pueden crear un nuevo canal en vivo haciendo clic en el botón `Add`.
 

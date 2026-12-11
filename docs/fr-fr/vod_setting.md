@@ -4,9 +4,9 @@
 
 ![Video On Demand Menu](_images/program/program_6.png)
 
-Le module `Video On Demand` permet de gérer les `VOD Category`, `VOD Program` et `VOD Upload`.
+Le module `Video On Demand` permet de gérer les `VOD Type`, `VOD Movie` et `Video Upload`.
 
-## VOD Category
+## VOD Type
 
 > Introduction
 
@@ -14,21 +14,21 @@ Le module `Video On Demand` permet de gérer les `VOD Category`, `VOD Program` e
 
 Créer/éditer/supprimer des catégories de films pour organiser la bibliothèque et faciliter la recherche côté abonné.
 
-![VOD Category Detail](_images/program/program_8.png)
+![VOD Type Detail](_images/program/program_8.png)
 
 1. <font color="red">**ID**</font> : généré automatiquement, modifiable (unique). Ordre d'affichage des catégories (plus petit = plus haut).
 
 2. <font color="red">**Name**</font> : nom de la catégorie affiché sur le set-top box.
 
-## VOD Program
+## VOD Movie
 
 > Introduction
 
-![VOD Program](_images/program/program_9.png)
+![VOD Movie](_images/program/program_9.png)
 
 Ajouter/éditer/supprimer les films et lier les fichiers vidéo. Visualiser le poster, les infos et le nombre de vues.
 
-![VOD Program-add](_images/program/program_10.png)
+![VOD Movie-add](_images/program/program_10.png)
 
 1. <font color="red">**Poster**</font> : image d'affiche du film, affichée sur le terminal.
 
@@ -62,19 +62,19 @@ Ajouter/éditer/supprimer les films et lier les fichiers vidéo. Visualiser le p
 
 > **Remarque** : le lecteur d'aperçu du fond a été mis à niveau vers un lecteur HTML5, de sorte que les aperçus de films peuvent être lus directement dans le navigateur sans plugin de lecteur tiers.
 
-## VOD Upload
+## Video Upload
 
 > Introduction
 
 ![Vod Upload](_images/program/program_11.png)
 
-Téléverser ou supprimer les fichiers vidéo. Le fichier doit respecter le standard Hooray : vidéo `HEVC/H.254/AV1`, audio `AAC/MP3/AC-3/E-AC-3/FLAC/DTS`, format <font color="red">OBLIGATOIREMENT</font> `.MP4`.
+Téléverser ou supprimer les fichiers vidéo. Le fichier doit respecter le standard Hooray : vidéo `HEVC/H.264/AV1`, audio `AAC/MP3/AC-3/E-AC-3/FLAC/DTS`, format <font color="red">OBLIGATOIREMENT</font> `.MP4`.
 
 !> :warning: **Le nom du fichier téléversé doit être sans symboles spéciaux ni espaces.**
 
 Cliquer sur `Choose File`, sélectionner la vidéo ; la page se rafraîchit et liste le fichier.
 
-!> Après l'upload, aller dans `VOD Program`, choisir le film puis cliquer sur l'icône de liaison pour associer le fichier.
+!> Après l'upload, aller dans `VOD Movie`, choisir le film puis cliquer sur l'icône de liaison pour associer le fichier.
 
 ![Vod Upload](_images/program/program_12.png)
 

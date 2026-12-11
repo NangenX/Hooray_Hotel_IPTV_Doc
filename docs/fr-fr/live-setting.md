@@ -6,15 +6,15 @@
 
 Le menu Program permet de créer, modifier et supprimer les réglages `Live` et `VOD`.
 
-## Live Packages
+## Live Category
 
 > Introduction
 
-![Live Package](_images/program/program_2.png)
+![Live Category](_images/program/program_2.png)
 
 Créer/éditer/supprimer les catégories de chaînes live pour organiser les sources par groupe. Chaque catégorie associe des chaînes live et peut avoir son poster.
 
-![Live Package-Add](_images/program/program_3.png)
+![Live Category-Add](_images/program/program_3.png)
 
 1. <font color="red">**ID**</font> : généré automatiquement (plus petit = affichage plus haut). Modifiable pour réordonner.
 
@@ -30,11 +30,11 @@ Créer/éditer/supprimer les catégories de chaînes live pour organiser les sou
 
 6. <font color="red">**STB Select**</font> : choisir les terminaux qui verront cette catégorie.
 
-## Live Program
+## Live Channel
 
 > Introduction
 
-![Live Program](_images/program/program_4.png)
+![Live Channel](_images/program/program_4.png)
 
 Ajouter en manuel ou en lot des chaînes live, puis éditer/supprimer. Protocoles supportés : UDP/RTP unicast, HTTP-TS/FLV, RTMP/RTMPS, HLS, DASH, etc.
 
@@ -44,9 +44,9 @@ Ajouter en manuel ou en lot des chaînes live, puis éditer/supprimer. Protocole
 
 2. <font color="red"> **Name** </font> : nom de la chaîne affiché côté set-top box.
 
-4. <font color="red"> **URL** </font> : adresse du flux à lire.
+3. <font color="red"> **URL** </font> : adresse du flux à lire.
 
-5. <font color="red"> **Image** </font> : logo de la chaîne affiché dans la liste et les détails.
+4. <font color="red"> **Image** </font> : logo de la chaîne affiché dans la liste et les détails.
 
 ## Canal radio
 

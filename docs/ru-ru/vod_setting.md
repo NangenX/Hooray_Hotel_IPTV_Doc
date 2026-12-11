@@ -4,9 +4,9 @@
 
 ![Video On Demand Menu](/_images/program/program_6.png)
 
-Меню VOD позволяет создавать, изменять и удалять `VOD Category`, `VOD Program` и `VOD Upload`.
+Меню VOD позволяет создавать, изменять и удалять `VOD Type`, `VOD Movie` и `Video Upload`.
 
-## VOD Category
+## VOD Type
 
 > Введение
 
@@ -14,20 +14,20 @@
 
 Здесь создаются/редактируются категории фильмов для удобного поиска. Нажмите `Add`, чтобы добавить категорию.
 
-![VOD Category Detail](/_images/program/program_8.png)
+![VOD Type Detail](/_images/program/program_8.png)
 
 1. <font color="red">**ID**</font>: генерируется системой; можно править без конфликтов. Меньший ID — выше в списке.
 2. <font color="red">**Name**</font>: имя категории на приставке.
 
-## VOD Program
+## VOD Movie
 
 > Введение
 
-![VOD Program](/_images/program/program_9.png)
+![VOD Movie](/_images/program/program_9.png)
 
 Здесь добавляют/редактируют/удаляют фильмы и привязывают файлы. Видны постер, данные и число запросов. Нажмите `Add`, чтобы добавить фильм.
 
-![VOD Program-add](/_images/program/program_10.png)
+![VOD Movie-add](/_images/program/program_10.png)
 
 1. <font color="red">**Poster**</font>: загрузите постер — отображается в списке.
 
@@ -61,19 +61,19 @@
 
 > **Примечание**: фоновый плеер предпросмотра обновлён до HTML5-плеера, поэтому предпросмотр фильмов можно воспроизводить прямо в браузере без сторонних плагинов плеера.
 
-## VOD Upload
+## Video Upload
 
 > Введение
 
 ![Vod Upload](/_images/program/program_11.png)
 
-Здесь загружают/удаляют файлы фильмов. Требования: видео `HEVC/H.254/AV1`, аудио `AAC/MP3/AC-3/E-AC-3/FLAC/DTS`, формат файла <font color="red">обязательно</font> `.MP4`.
+Здесь загружают/удаляют файлы фильмов. Требования: видео `HEVC/H.264/AV1`, аудио `AAC/MP3/AC-3/E-AC-3/FLAC/DTS`, формат файла <font color="red">обязательно</font> `.MP4`.
 
 !> :warning: Имя файла — без спецсимволов и пробелов.
 
 `Choose File` — выбрать файл; после загрузки список обновится.
 
-!> После загрузки перейдите в `VOD Program`, выберите фильм и свяжите его с файлом.
+!> После загрузки перейдите в `VOD Movie`, выберите фильм и свяжите его с файлом.
 
 ![Vod Upload](/_images/program/program_12.png)
 
