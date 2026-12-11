@@ -50,7 +50,7 @@ Sur un modèle activé, sans ce composant le message ne s'affiche pas sur la TV,
 
 ### Étape 3 - Effectuer le check-in
 
-Ouvrez `Client Manage`, cliquez sur `Check-In` pour la chambre, saisissez le nom du client puis choisissez un message dans la liste déroulante. La liste ne contient que les modèles dont le champ `Clients` inclut cette chambre.
+Ouvrez `Room Status`, cliquez sur `Check in` pour la chambre, saisissez le nom du client puis choisissez un message dans la liste déroulante. La liste ne contient que les modèles dont le champ `Clients` inclut cette chambre.
 
 Le nom du client est inséré dans `%s%` dès la saisie, et modifier le nom réapplique le modèle sélectionné (les modifications manuelles du texte sont écrasées).
 

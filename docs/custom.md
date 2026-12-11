@@ -50,7 +50,7 @@ In an enabled template, without this component the greeting is not displayed on 
 
 ### Step 3 - Check in the room
 
-Open `Client Manage`, press `Check-In` on the room and enter the guest name, then choose a greeting from the drop-down list. The list contains only the templates whose `Clients` include this room.
+Open `Room Status`, press `Check in` on the room and enter the guest name, then choose a greeting from the drop-down list. The list contains only the templates whose `Clients` include this room.
 
 The guest name is inserted into `%s%` as soon as it is typed, and editing the name re-applies the selected template (manual edits to the text are overwritten).
 

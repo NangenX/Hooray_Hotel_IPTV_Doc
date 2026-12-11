@@ -50,7 +50,7 @@ En una plantilla habilitada, sin este componente el mensaje no se muestra en la 
 
 ### Paso 3 - Realizar el check-in
 
-Abra `Client Manage`, pulse `Check-In` en la habitación, introduzca el nombre del huésped y elija un mensaje en la lista desplegable. La lista solo contiene las plantillas cuyo campo `Clients` incluye esta habitación.
+Abra `Room Status`, pulse `Check in` en la habitación, introduzca el nombre del huésped y elija un mensaje en la lista desplegable. La lista solo contiene las plantillas cuyo campo `Clients` incluye esta habitación.
 
 El nombre del huésped se inserta en `%s%` en cuanto se escribe, y al modificar el nombre se vuelve a aplicar la plantilla seleccionada (se sobrescriben los cambios manuales del texto).
 
