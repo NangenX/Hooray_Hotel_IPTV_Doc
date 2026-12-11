@@ -2,7 +2,7 @@
 
 > Introduction
 
-![Advertisement](_images/ads/ads_1.png)
+![Advertisement](_images/ads/ads_1.png ':size=40%')
 
 Dans le module Publicités, l'administrateur publie des informations et campagnes à destination des équipements en chambre.
 
@@ -10,13 +10,13 @@ Dans le module Publicités, l'administrateur publie des informations et campagne
 
 > Introduction
 
-![Advertisement-Rolling Subtitle](_images/ads/ads_2.png)
+![Advertisement-Rolling Subtitle](_images/ads/ads_2.png ':size=80%')
 
 L'administrateur peut envoyer des sous-titres défilants différents selon les groupes de terminaux, avec choix des couleurs de police et d'arrière-plan.
 
 Cliquez sur `Add` pour créer un sous-titre défilant.
 
-![Advertisement-Rolling Subtitle-Add](_images/ads/ads_3.png)
+![Advertisement-Rolling Subtitle-Add](_images/ads/ads_3.png ':size=80%')
 
 <font color="red">**Content**</font> : saisir le texte à diffuser.
 
@@ -32,13 +32,13 @@ Cliquez sur `Add` pour créer un sous-titre défilant.
 
 > Introduction
 
-![Advertisement-Email-1 ](_images/ads/ads_4.png)
+![Advertisement-Email-1 ](_images/ads/ads_4.png ':size=80%')
 
 Le système peut pousser un message sous forme d'Email directement vers le client, qui l'ouvre sur le terminal pour en voir le détail.
 
 Cliquez sur `Add` pour créer un message Email.
 
-![Advertisement-Email-1 ](_images/ads/ads_5.png)
+![Advertisement-Email-1 ](_images/ads/ads_5.png ':size=80%')
 
 <font color="red">**Client**</font> : sélectionner un groupe ou un terminal.
 
@@ -56,7 +56,7 @@ L'arrière-plan vidéo se configure dans le menu `Custom`, à côté de `Welcome
 
 > Introduction
 
-![Advertisement](_images/ads/ads_8.png)
+![Advertisement](_images/ads/ads_8.png ':size=80%')
 
 `Ads Material` liste les médias importés. L'administrateur peut ajouter, éditer ou supprimer des éléments.
 
@@ -64,7 +64,7 @@ L'arrière-plan vidéo se configure dans le menu `Custom`, à côté de `Welcome
 
 Cliquez sur `Add` pour téléverser un média.
 
-![Advertisement-Ads Materia-Add ](_images/ads/ads_9.png)
+![Advertisement-Ads Materia-Add ](_images/ads/ads_9.png ':size=80%')
 
 <font color="red">**Upload**</font> : sélectionner l'image ou la vidéo à importer. Les fichiers volumineux sont téléchargés par fragments (téléchargement reprenable), de sorte qu'un téléchargement interrompu peut continuer au lieu de redémarrer.
 
@@ -76,13 +76,13 @@ Cliquez sur `Add` pour téléverser un média.
 
 ### Supprimer
 
-![Advertisement-Ads Materia-Del ](_images/ads/ads_10.png) Utiliser `Del` pour retirer un média. Si une campagne l'utilise encore, le terminal ne recevra plus ce média.
+![Advertisement-Ads Materia-Del ](_images/ads/ads_10.png ':size=50%') Utiliser `Del` pour retirer un média. Si une campagne l'utilise encore, le terminal ne recevra plus ce média.
 
 ## Super Ads
 
 > Introduction
 
-![Advertisement-Super Ads ](_images/ads/ads_11.png)
+![Advertisement-Super Ads ](_images/ads/ads_11.png ':size=80%')
 
 Quatre types sont gérés : `boot ads`, `commercial ads`, `side ads` et `emergency ads`.
 
@@ -96,7 +96,7 @@ Quatre types sont gérés : `boot ads`, `commercial ads`, `side ads` et `emerge
 
 ### Créer / Modifier
 
-![Advertisement-Super Ads ](_images/ads/ads_12.png)
+![Advertisement-Super Ads ](_images/ads/ads_12.png ':size=80%')
 
 Après `Add` ou `Edit`, renseignez les champs requis.
 

@@ -2,7 +2,7 @@
 
 >Introduction
 
-![Advertisement](_images/ads/ads_1.png)
+![Advertisement](_images/ads/ads_1.png ':size=40%')
 
 En la sección de publicidad, los administradores pueden publicar información y anuncios para los dispositivos en las habitaciones.
 
@@ -10,13 +10,13 @@ En la sección de publicidad, los administradores pueden publicar información y
 
 >Introduction
 
-![Advertisement-Rolling Subtitle](_images/ads/ads_2.png)
+![Advertisement-Rolling Subtitle](_images/ads/ads_2.png ':size=80%')
 
 En el sistema IPTV del hotel, el administrador puede enviar contenidos de subtítulos rodantes distintos para diferentes grupos de categoría. Los subtítulos rodantes pueden configurarse con color de fuente y color de fondo.
 
 Presione el botón `Add` para crear `Rolling Subtitles`.
 
-![Advertisement-Rolling Subtitle-Add](_images/ads/ads_3.png)
+![Advertisement-Rolling Subtitle-Add](_images/ads/ads_3.png ':size=80%')
 
 <font color="red">**Content**</font>: Introduzca el contenido a enviar en `Content`.
 
@@ -32,13 +32,13 @@ Presione el botón `Add` para crear `Rolling Subtitles`.
 
 >Introduction
 
-![Advertisement-Email-1 ](_images/ads/ads_4.png)
+![Advertisement-Email-1 ](_images/ads/ads_4.png ':size=80%')
 
 En el sistema IPTV es posible enviar un mensaje en forma de correo electrónico, que puede ser enviado directamente al cliente correspondiente. El cliente debe confirmar y abrirlo en el terminal para ver los detalles.
 
 Presione `Add` para crear `Email Message`.
 
-![Advertisement-Email-1 ](_images/ads/ads_5.png)
+![Advertisement-Email-1 ](_images/ads/ads_5.png ':size=80%')
 
 <font color="red">**Client**</font>: En `Client`, seleccione un grupo o especifique un dispositivo para enviar el correo.
 
@@ -56,7 +56,7 @@ El fondo de video se configura en el menú `Custom`, junto a `Welcome Words` y `
 
 >Introduction
 
-![Advertisement](_images/ads/ads_8.png)
+![Advertisement](_images/ads/ads_8.png ':size=80%')
 
 En `Ads Material`, el material subido se muestra en la página como una lista, y el administrador puede gestionar el material mediante los botones `Add`, `Edit` y `Delete`.
 
@@ -66,7 +66,7 @@ En `Ads Material`, el material subido se muestra en la página como una lista, y
 
 Presione `Add` para subir material a la lista.
 
-![Advertisement-Ads Materia-Add ](_images/ads/ads_9.png)
+![Advertisement-Ads Materia-Add ](_images/ads/ads_9.png ':size=80%')
 
 <font color="red">**Upload**</font>: Haga clic en el botón `Upload` para seleccionar la imagen o video a subir; el sistema cargará automáticamente el material. Los archivos grandes se cargan por fragmentos (carga reanudable), por lo que una carga interrumpida puede continuar en lugar de reiniciarse.
 
@@ -78,13 +78,13 @@ Presione `Add` para subir material a la lista.
 
 ### Ads Material - Eliminar
 
-![Advertisement-Ads Materia-Del ](_images/ads/ads_10.png) Presione `Del` para eliminar material subido de la lista. Si el material se elimina mientras el anuncio sigue activo, el dispositivo terminal no recibirá más ese material.
+![Advertisement-Ads Materia-Del ](_images/ads/ads_10.png ':size=50%') Presione `Del` para eliminar material subido de la lista. Si el material se elimina mientras el anuncio sigue activo, el dispositivo terminal no recibirá más ese material.
 
 ## Súper anuncios
 
 >Introduction
 
-![Advertisement-Super Ads ](_images/ads/ads_11.png)
+![Advertisement-Super Ads ](_images/ads/ads_11.png ':size=80%')
 
 En la página de Super Ads, el administrador debe crear, editar y eliminar 4 categorías de anuncios: `boot ads`, `Commercial ads`, `side ads` y `emergency ads`.
 
@@ -100,7 +100,7 @@ En la página de Super Ads, el administrador debe crear, editar y eliminar 4 cat
 
 >Introduction
 
-![Advertisement-Super Ads ](_images/ads/ads_12.png)
+![Advertisement-Super Ads ](_images/ads/ads_12.png ':size=80%')
 
 Tras pulsar `Add` o `Edit`, el administrador entra en la página de creación/edición donde debe rellenar la información correspondiente.
 

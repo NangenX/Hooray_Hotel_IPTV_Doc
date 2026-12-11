@@ -2,7 +2,7 @@
 
 >Introduction
 
-![Advertisement](_images/ads/ads_1.png) 
+![Advertisement](_images/ads/ads_1.png ':size=40%') 
 
 In the advertisement, administrators can publish information and advertisements for room devices.
 
@@ -10,13 +10,13 @@ In the advertisement, administrators can publish information and advertisements 
 
 >Introduction
 
-![Advertisement-Rolling Subtitle](_images/ads/ads_2.png) 
+![Advertisement-Rolling Subtitle](_images/ads/ads_2.png ':size=80%') 
 
 In hotel IPTV system, the administrator can send different contents of rolling subtitles for different category groups, and the rolling subtitles can be set with font color and background color.
 
 Press `Add` button to create the `Rolling Subtitles`
 
-![Advertisement-Rolling Subtitle-Add](_images/ads/ads_3.png) 
+![Advertisement-Rolling Subtitle-Add](_images/ads/ads_3.png ':size=80%') 
 
 <font color="red">**Content**</font>:Enter the content to be sent in `Content`
 
@@ -32,13 +32,13 @@ Press `Add` button to create the `Rolling Subtitles`
 
 >Introduction
 
-![Advertisement-Email-1 ](_images/ads/ads_4.png) 
+![Advertisement-Email-1 ](_images/ads/ads_4.png ':size=80%') 
 
 In the IPTV system, it is possible to send a message in the form of an Email, which can be pushed directly to the corresponding customer, and the customer needs to confirm and open it in the terminal to view the details.
 
 Press `Add` button to create the `Email Message`
 
-![Advertisement-Email-1 ](_images/ads/ads_5.png)
+![Advertisement-Email-1 ](_images/ads/ads_5.png ':size=80%')
 
 <font color="red">**Client**</font>: In `Client`, select a group or specify a device to send email message.
 
@@ -56,7 +56,7 @@ The video background is configured in the `Custom` menu, next to `Welcome Words`
 
 >Introduction
 
-![Advertisement](_images/ads/ads_8.png)
+![Advertisement](_images/ads/ads_8.png ':size=80%')
 
 In `Ads Material`, the uploaded material will be displayed in the page as a list, and the administrator can manage the material by using the `Add`, `Edit` and `Delete` buttons.
 
@@ -66,7 +66,7 @@ In `Ads Material`, the uploaded material will be displayed in the page as a list
 
 Press `Add` button to upload the material to the list.
 
-![Advertisement-Ads Materia-Add ](_images/ads/ads_9.png)
+![Advertisement-Ads Materia-Add ](_images/ads/ads_9.png ':size=80%')
 
 <font color="red">**Upload**</font> Click the `Upload button1`, the administrator selects the image or video material that needs to be uploaded, and the system will automatically upload the selected material into the system. Large files are uploaded in chunks (resumable upload), so an interrupted upload can continue instead of restarting.
 
@@ -78,13 +78,13 @@ Press `Add` button to upload the material to the list.
 
 ### Ads Material-Delete
 
-![Advertisement-Ads Materia-Del ](_images/ads/ads_10.png) Press `Del` button to del uploaded material from list, when the material del and the Ads still working, the terminal side will not receive the material.
+![Advertisement-Ads Materia-Del ](_images/ads/ads_10.png ':size=50%') Press `Del` button to del uploaded material from list, when the material del and the Ads still working, the terminal side will not receive the material.
 
 ## Super Ads
 
 >Introduction
 
-![Advertisement-Super Ads ](_images/ads/ads_11.png)
+![Advertisement-Super Ads ](_images/ads/ads_11.png ':size=80%')
 
 In Super Ads page, administrator needs to create, edit and delete 4 different categories of ads, 4 types of ads are `boot ads`, `Commerical ads`, `side ads` and `emergency ads`.
 
@@ -100,7 +100,7 @@ In Super Ads page, administrator needs to create, edit and delete 4 different ca
 
 >Introduction
 
-![Advertisement-Super Ads ](_images/ads/ads_12.png)
+![Advertisement-Super Ads ](_images/ads/ads_12.png ':size=80%')
 
 After clicking the `Add` or `Edit` button, the administrator enters the Create or Edit page, where the corresponding information needs to be filled in for the created or modified advertisement.
 

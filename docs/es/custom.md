@@ -127,13 +127,13 @@ Cargue la imagen de vista previa e información del título de la introducción 
 
 >Introduction
 
-![Video Background](_images/custom/custom_12.png)
+![Video Background](_images/custom/custom_12.png ':size=80%')
 
 En el menú `Video Background`, los administradores pueden gestionar y controlar el fondo de video. Tras habilitar esta función, suba un archivo de video en formato MP4 para mostrarse en este menú; el dispositivo terminal descargará y reproducirá automáticamente el archivo.
 
 Presione `Add` para crear el `Video Background`.
 
-![Video Background - Add](_images/custom/custom_13.png)
+![Video Background - Add](_images/custom/custom_13.png ':size=80%')
 
 <font color="red">**Video**</font>: Seleccione el archivo MP4 que desea subir; el archivo debe cumplir el formato de video H.264 y audio AAC.
 <font color="red">**Clients**</font>: En `Clients`, seleccione un grupo o especifique un dispositivo para mostrar el fondo de video.

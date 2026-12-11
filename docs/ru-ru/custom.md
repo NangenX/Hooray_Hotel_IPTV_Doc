@@ -127,13 +127,13 @@ Upload the preview image and title information of the general introduction in th
 
 > Введение
 
-![Video Background](_images/custom/custom_12.png)
+![Video Background](_images/custom/custom_12.png ':size=80%')
 
 В меню `Video Background` администратор управляет видеозаставкой. После включения функции загрузите MP4 (видео H.264, аудио AAC); терминалы автоматически скачивают и воспроизводят ролик.
 
 Нажмите `Add`, чтобы добавить видеофон.
 
-![Video Background - Add](_images/custom/custom_13.png)
+![Video Background - Add](_images/custom/custom_13.png ':size=80%')
 
 <font color="red">**Video**</font>: выберите MP4-файл (H.264/AAC).
 

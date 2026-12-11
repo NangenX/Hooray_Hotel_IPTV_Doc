@@ -127,13 +127,13 @@ Upload the preview image and title information of the general introduction in th
 
 >Introduction
 
-![Video Background](_images/custom/custom_12.png) 
+![Video Background](_images/custom/custom_12.png ':size=80%') 
 
 In the `Video Background` menu, administrators can manage and control the video background. After enabling the video background feature in the setting, upload the MP4 video format file to be displayed in this menu, and the terminal device will automatically download and play the video file.
 
 Press `Add` button to create the `Video Background`
 
-![Video Background - Add](_images/custom/custom_13.png)
+![Video Background - Add](_images/custom/custom_13.png ':size=80%')
 
 <font color="red">**Video**</font>: Select the MP4 video format file you want to upload at Video, MP4 file needs to meet the video format H.264, audio format AAC.
 <font color="red">**Clients**</font>: In `Clients`, select a group or specify a device to display the video background.

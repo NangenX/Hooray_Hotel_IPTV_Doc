@@ -127,13 +127,13 @@
 
 >مقدمة
 
-![Video Background](_images/custom/custom_12.png) 
+![Video Background](_images/custom/custom_12.png ':size=80%') 
 
 في قائمة `Video Background`، يمكن للمسؤولين إدارة والتحكم في خلفية الفيديو. بعد تمكين ميزة خلفية الفيديو في الإعدادات، قم بتحميل ملف بتنسيق MP4 ليتم عرضه في هذه القائمة، وسيقوم الجهاز الطرفي تلقائيًا بتنزيل وتشغيل ملف الفيديو.
 
 اضغط على زر `Add` لإنشاء `Video Background`
 
-![Video Background - Add](_images/custom/custom_13.png)
+![Video Background - Add](_images/custom/custom_13.png ':size=80%')
 
 <font color="red">**Video**</font>: حدد ملف بتنسيق فيديو MP4 الذي تريد تحميله في `Video`، يجب أن يلبي ملف MP4 تنسيق الفيديو H.264، وتنسيق الصوت AAC.
 <font color="red">**Clients**</font>: في `Clients`، حدد مجموعة أو حدد جهازًا لعرض خلفية الفيديو.

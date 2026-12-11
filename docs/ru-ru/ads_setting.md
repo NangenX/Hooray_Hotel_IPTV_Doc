@@ -2,7 +2,7 @@
 
 > Введение
 
-![Advertisement](_images/ads/ads_1.png)
+![Advertisement](_images/ads/ads_1.png ':size=40%')
 
 Здесь администраторы публикуют информацию и объявления для устройств в номерах.
 
@@ -10,13 +10,13 @@
 
 > Введение
 
-![Advertisement-Rolling Subtitle](_images/ads/ads_2.png)
+![Advertisement-Rolling Subtitle](_images/ads/ads_2.png ':size=80%')
 
 Можно отправлять разные тексты бегущих строк для разных групп устройств, задавая цвет шрифта и фона.
 
 Нажмите `Add`, чтобы создать `Rolling Subtitles`.
 
-![Advertisement-Rolling Subtitle-Add](_images/ads/ads_3.png)
+![Advertisement-Rolling Subtitle-Add](_images/ads/ads_3.png ':size=80%')
 
 <font color="red">**Content**</font>: введите текст бегущей строки.
 
@@ -32,13 +32,13 @@
 
 > Введение
 
-![Advertisement-Email-1 ](_images/ads/ads_4.png)
+![Advertisement-Email-1 ](_images/ads/ads_4.png ':size=80%')
 
 Можно отправлять сообщение в виде Email, оно пушится нужному клиенту, который открывает его на терминале.
 
 Нажмите `Add`, чтобы создать `Email Message`.
 
-![Advertisement-Email-1 ](_images/ads/ads_5.png)
+![Advertisement-Email-1 ](_images/ads/ads_5.png ':size=80%')
 
 <font color="red">**Client**</font>: выберите группу или устройство.
 
@@ -56,7 +56,7 @@
 
 > Введение
 
-![Advertisement](_images/ads/ads_8.png)
+![Advertisement](_images/ads/ads_8.png ':size=80%')
 
 В `Ads Material` загруженные материалы показаны списком; их можно добавлять, редактировать и удалять.
 
@@ -66,7 +66,7 @@
 
 Нажмите `Add`, чтобы загрузить материал.
 
-![Advertisement-Ads Materia-Add ](_images/ads/ads_9.png)
+![Advertisement-Ads Materia-Add ](_images/ads/ads_9.png ':size=80%')
 
 <font color="red">**Upload**</font>: нажмите кнопку загрузки и выберите изображение или видео — оно загрузится в систему. Большие файлы загружаются по частям (возобновляемая загрузка), поэтому прерванная загрузка может продолжиться, а не начаться заново.
 
@@ -78,13 +78,13 @@
 
 ### Удаление материалов
 
-![Advertisement-Ads Materia-Del ](_images/ads/ads_10.png) Нажмите `Del`, чтобы удалить материал. Если материал удалить, пока реклама активна, терминалы перестанут его получать.
+![Advertisement-Ads Materia-Del ](_images/ads/ads_10.png ':size=50%') Нажмите `Del`, чтобы удалить материал. Если материал удалить, пока реклама активна, терминалы перестанут его получать.
 
 ## Super Ads
 
 > Введение
 
-![Advertisement-Super Ads ](_images/ads/ads_11.png)
+![Advertisement-Super Ads ](_images/ads/ads_11.png ':size=80%')
 
 Здесь создаются/редактируются/удаляются 4 категории: `boot ads`, `commercial ads`, `side ads`, `emergency ads`.
 
@@ -100,7 +100,7 @@
 
 > Введение
 
-![Advertisement-Super Ads ](_images/ads/ads_12.png)
+![Advertisement-Super Ads ](_images/ads/ads_12.png ':size=80%')
 
 Нажмите `Add` или `Edit`, чтобы открыть форму и заполнить данные.
 

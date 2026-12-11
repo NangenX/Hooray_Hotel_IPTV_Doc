@@ -2,7 +2,7 @@
 
 >مقدمة
 
-![Advertisement](_images/ads/ads_1.png) 
+![Advertisement](_images/ads/ads_1.png ':size=40%') 
 
 في `Advertisement`، يمكن للمسؤولين نشر المعلومات والإعلانات لأجهزة الغرف.
 
@@ -10,13 +10,13 @@
 
 >مقدمة
 
-![Advertisement-Rolling Subtitle](_images/ads/ads_2.png) 
+![Advertisement-Rolling Subtitle](_images/ads/ads_2.png ':size=80%') 
 
 في نظام Hotel IPTV، يمكن للمسؤول إرسال محتويات مختلفة من الترجمات المتحركة لمجموعات فئات مختلفة، ويمكن تعيين الترجمات المتحركة بلون الخط ولون الخلفية.
 
 اضغط على زر `Add` لإنشاء `Rolling Subtitles`
 
-![Advertisement-Rolling Subtitle-Add](_images/ads/ads_3.png) 
+![Advertisement-Rolling Subtitle-Add](_images/ads/ads_3.png ':size=80%') 
 
 <font color="red">**Content**</font>: أدخل المحتوى المراد إرساله في `Content`
 
@@ -32,13 +32,13 @@
 
 >مقدمة
 
-![Advertisement-Email-1 ](_images/ads/ads_4.png) 
+![Advertisement-Email-1 ](_images/ads/ads_4.png ':size=80%') 
 
 في نظام IPTV، من الممكن إرسال رسالة في شكل `Email`، والتي يمكن دفعها مباشرة إلى العميل المقابل، ويحتاج العميل إلى تأكيدها وفتحها في الجهاز الطرفي لعرض التفاصيل.
 
 اضغط على زر `Add` لإنشاء `Email Message`
 
-![Advertisement-Email-1 ](_images/ads/ads_5.png)
+![Advertisement-Email-1 ](_images/ads/ads_5.png ':size=80%')
 
 <font color="red">**Client**</font>: في `Client`، حدد مجموعة أو حدد جهازًا لإرسال رسالة البريد الإلكتروني.
 
@@ -56,7 +56,7 @@
 
 >مقدمة
 
-![Advertisement](_images/ads/ads_8.png)
+![Advertisement](_images/ads/ads_8.png ':size=80%')
 
 في `Ads Material`، سيتم عرض المواد المحملة في الصفحة كقائمة، ويمكن للمسؤول إدارة المواد باستخدام أزرار `Add` و `Edit` و `Delete`.
 
@@ -66,7 +66,7 @@
 
 اضغط على زر `Add` لتحميل المادة إلى القائمة.
 
-![Advertisement-Ads Materia-Add ](_images/ads/ads_9.png)
+![Advertisement-Ads Materia-Add ](_images/ads/ads_9.png ':size=80%')
 
 <font color="red">**Upload**</font> انقر على `Upload button1`، يختار المسؤول مادة الصورة أو الفيديو التي يجب تحميلها، وسيقوم النظام تلقائيًا بتحميل المادة المحددة إلى النظام. يتم رفع الملفات الكبيرة على شكل أجزاء (رفع قابل للاستئناف)، بحيث يمكن للرفع المتقطع أن يستمر بدلاً من إعادة البدء.
 
@@ -78,13 +78,13 @@
 
 ### Ads Material-Delete
 
-![Advertisement-Ads Materia-Del ](_images/ads/ads_10.png) اضغط على زر `Del` لحذف المادة المحملة من القائمة، عندما يتم حذف المادة والإعلان لا يزال يعمل، لن يتلقى الجانب الطرفي المادة.
+![Advertisement-Ads Materia-Del ](_images/ads/ads_10.png ':size=50%') اضغط على زر `Del` لحذف المادة المحملة من القائمة، عندما يتم حذف المادة والإعلان لا يزال يعمل، لن يتلقى الجانب الطرفي المادة.
 
 ## Super Ads
 
 >مقدمة
 
-![Advertisement-Super Ads ](_images/ads/ads_11.png)
+![Advertisement-Super Ads ](_images/ads/ads_11.png ':size=80%')
 
 في صفحة `Super Ads`، يحتاج المسؤول إلى إنشاء وتحرير وحذف 4 فئات مختلفة من الإعلانات، 4 أنواع من الإعلانات هي `boot ads` و `Commerical ads` و `side ads` و `emergency ads`.
 
@@ -100,7 +100,7 @@
 
 >مقدمة
 
-![Advertisement-Super Ads ](_images/ads/ads_12.png)
+![Advertisement-Super Ads ](_images/ads/ads_12.png ':size=80%')
 
 بعد النقر على زر `Add` أو `Edit`، يدخل المسؤول إلى صفحة الإنشاء أو التحرير، حيث يجب ملء المعلومات المقابلة للإعلان الذي تم إنشاؤه أو تعديله.
 
