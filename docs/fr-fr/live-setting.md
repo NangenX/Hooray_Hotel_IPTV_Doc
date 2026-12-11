@@ -86,7 +86,7 @@ Dans `Lecture en direct forcée`, les administrateurs peuvent créer une tâche 
 
 ### Créer une tâche de lecture forcée
 
-![Lecture en direct forcée - Créer](_images/program/forced_play_2.png ':size=80%')
+![Lecture en direct forcée - Créer](_images/program/forced_play_2.png ':size=50%')
 
 <!-- 📷 Capture à compléter : fenêtre de création d'une tâche de lecture forcée -->
 
@@ -102,7 +102,7 @@ Appuyez sur le bouton `Ajouter` / `Créer une tâche` pour créer une nouvelle t
 
 ### Surveiller l'état de la tâche
 
-![Lecture en direct forcée - Surveillance](_images/program/forced_play_3.png ':size=80%')
+![Lecture en direct forcée - Surveillance](_images/program/forced_play_3.png ':size=50%')
 
 <!-- 📷 Capture à compléter : surveillance de la tâche/détails du dispositif -->
 

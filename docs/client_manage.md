@@ -10,13 +10,13 @@ In `Client Menu`, the administrator needs to configure the corresponding equipme
 
 >Introduction
 
-![Room Category](_images/client/client_2.png)
+![Room Category](_images/client/client_2.png ':size=80%')
 
 In `Room Category`, the administrator needs to set the logical classification name, in Hooray hotel IPTV logical classification named for distinguishing equipment belonging to different floors or different usage, for example, there are more than one piece of equipment placed on the 1st floor, then set the classification name for L1, and so on.
 
 Press `Add` button to create the `Room Category`
 
-![Room Category - Add](_images/client/client_3.png)
+![Room Category - Add](_images/client/client_3.png ':size=80%')
 
 1. <font color="red">**Group Name**</font>: In `Group Name`, the administrator sets the logical category name.
 
@@ -24,7 +24,7 @@ Press `Add` button to create the `Room Category`
 
 >Introduction
 
-![Room Information](_images/client/client_4.png)
+![Room Information](_images/client/client_4.png ':size=80%')
 
 In `Room Information`, this page displays all the current online and offline devices, the administrator can manage the device name and `WIFI hotspot status` (abandoned) through this page, and in the device list, you can view the classification to which the device belongs, the corresponding room number and other device information and so on.
 
@@ -47,11 +47,11 @@ Press `Add` button to create the `Room Information`
 
 >Introduction
 
-![Room Status](_images/client/client_7.png)
+![Room Status](_images/client/client_7.png ':size=80%')
 
 In the Room Status page, the administrator can operate the check-in and check-out of the corresponding equipment, and the unchecked-in equipment can view the information of the previously checked-in customers and their consumption records. The checked-in devices can operate online orders, consumption records, edit guest information, view previous check-in records and check-out operations.
 
-![Room Status Check-In Status](_images/client/client_8.png)
+![Room Status Check-In Status](_images/client/client_8.png ':size=50%')
 
 <font color="red">**Request**</font> Click the `request` button, will jump to the guest's current booking operation page, in the page, administrator can view the guest's booking of the room, the administrator through the operation button to confirm the order or delete the order. After the corresponding operation, the result will be returned to the guest and presented status of the hotel app.
 
@@ -63,7 +63,7 @@ In the Room Status page, the administrator can operate the check-in and check-ou
 
 <font color="red">**Check-Out**</font> After clicking the `Check-Out` button, the device automatically enters the Check-Out state, in which all services are unavailable.
 
-![Room Status Check-In Status](_images/client/client_9.png)
+![Room Status Check-In Status](_images/client/client_9.png ':size=80%')
 
 <font color="red">**Check-In**</font> Click the `Check-In` button, the administrator needs to fill in the name of the check-in customer and the welcome message displayed on the big screen. The greetings available in the list are configured in `Custom Setting` → `Welcome Words`.
 

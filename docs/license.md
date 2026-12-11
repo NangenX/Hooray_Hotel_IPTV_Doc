@@ -8,7 +8,7 @@ In `License`, administrators manage the license of the IPTV system. The license 
 
 ## License Status
 
-![License Status](_images/license/license_2.png ':size=80%')
+![License Status](_images/license/license_2.png ':size=50%')
 
 The license page displays the current license information:
 
@@ -24,13 +24,13 @@ The license page displays the current license information:
 
 ## Fingerprint
 
-![Fingerprint](_images/license/license_3.png ':size=80%')
+![Fingerprint](_images/license/license_3.png ':size=50%')
 
 Press the `Download Machine Fingerprint JSON` button to generate the fingerprint of the current server and save it as a JSON file. The fingerprint is a unique identifier of the server hardware; send the file to the license issuer so that a license bound to this server can be generated.
 
 ## Upload License
 
-![Upload License](_images/license/license_4.png ':size=80%')
+![Upload License](_images/license/license_4.png ':size=50%')
 
 After obtaining the license file from the license issuer:
 

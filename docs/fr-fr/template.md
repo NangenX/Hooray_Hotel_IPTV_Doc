@@ -12,7 +12,7 @@ Dans `Modèles`, les administrateurs peuvent créer et gérer des modèles d'int
 
 > Introduction
 
-![Liste des modèles](_images/template/template_2.png ':size=80%')
+![Liste des modèles](_images/template/template_2.png ':size=50%')
 
 <!-- 📷 Capture à compléter : page Liste des modèles -->
 

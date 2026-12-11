@@ -8,7 +8,7 @@
 
 ## حالة الترخيص
 
-![حالة الترخيص](_images/license/license_2.png ':size=80%')
+![حالة الترخيص](_images/license/license_2.png ':size=50%')
 
 تعرض صفحة الترخيص معلومات الترخيص الحالية:
 
@@ -24,13 +24,13 @@
 
 ## البصمة
 
-![البصمة](_images/license/license_3.png ':size=80%')
+![البصمة](_images/license/license_3.png ':size=50%')
 
 اضغط زر `Download Machine Fingerprint JSON` لإنشاء بصمة الخادم الحالي وحفظها في ملف JSON. البصمة معرّف فريد لعتاد الخادم؛ أرسل الملف إلى جهة إصدار الترخيص حتى تُنشأ ترخيصًا مرتبطًا بهذا الخادم.
 
 ## رفع الترخيص
 
-![رفع الترخيص](_images/license/license_4.png ':size=80%')
+![رفع الترخيص](_images/license/license_4.png ':size=50%')
 
 بعد الحصول على ملف الترخيص من جهة الإصدار:
 

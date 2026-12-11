@@ -8,7 +8,7 @@ Dans `Licence`, les administrateurs gèrent la licence du système IPTV. La lice
 
 ## État de la licence
 
-![État de la licence](_images/license/license_2.png ':size=80%')
+![État de la licence](_images/license/license_2.png ':size=50%')
 
 La page de licence affiche les informations actuelles de la licence :
 
@@ -24,13 +24,13 @@ La page de licence affiche les informations actuelles de la licence :
 
 ## Empreinte
 
-![Empreinte](_images/license/license_3.png ':size=80%')
+![Empreinte](_images/license/license_3.png ':size=50%')
 
 Appuyez sur le bouton `Download Machine Fingerprint JSON` pour générer l'empreinte du serveur actuel et l'enregistrer dans un fichier JSON. L'empreinte est un identifiant unique du matériel du serveur ; envoyez le fichier à l'émetteur de la licence afin qu'il génère une licence liée à ce serveur.
 
 ## Télécharger la licence
 
-![Télécharger la licence](_images/license/license_4.png ':size=80%')
+![Télécharger la licence](_images/license/license_4.png ':size=50%')
 
 Après avoir obtenu le fichier de licence auprès de l'émetteur :
 

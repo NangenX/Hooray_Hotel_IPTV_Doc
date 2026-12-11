@@ -95,7 +95,7 @@ Dans la version actuelle, les champs timeshift (TV différée) ne sont pas affic
 
 > Introduction
 
-![Graphiques de données](_images/setting/charts_1.png ':size=80%')
+![Graphiques de données](_images/setting/charts_1.png ':size=50%')
 
 
 Dans `Graphiques de données`, les administrateurs peuvent consulter les statistiques de fonctionnement du système IPTV, notamment :

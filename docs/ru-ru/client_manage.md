@@ -10,13 +10,13 @@
 
 > Введение
 
-![Room Category](/_images/client/client_2.png)
+![Room Category](/_images/client/client_2.png ':size=80%')
 
 В `Room Category` задайте логические группы (этажи/зоны/назначения). Например, для техники на 1‑м этаже можно создать категорию `L1`.
 
 Нажмите `Add`, чтобы создать категорию.
 
-![Room Category - Add](/_images/client/client_3.png)
+![Room Category - Add](/_images/client/client_3.png ':size=80%')
 
 1. <font color="red">**Group Name**</font>: имя логической категории.
 
@@ -24,7 +24,7 @@
 
 > Введение
 
-![Room Information](/_images/client/client_4.png)
+![Room Information](/_images/client/client_4.png ':size=80%')
 
 В `Room Information` показаны онлайн/офлайн устройства. Здесь управляют именем устройства, категорией, номером комнаты и др. Переключатель хотспота Wi‑Fi оставлен для совместимости (функция недоступна на Android).
 
@@ -46,11 +46,11 @@
 
 > Введение
 
-![Room Status](/_images/client/client_7.png)
+![Room Status](/_images/client/client_7.png ':size=80%')
 
 В `Room Status` выполняются заселение/выезд устройств, просмотр истории гостей и их покупок. Для заселённых устройств доступны онлайн-заказы, записи потребления, редактирование данных гостя и история заездов.
 
-![Room Status Check-In Status](/_images/client/client_8.png)
+![Room Status Check-In Status](/_images/client/client_8.png ':size=50%')
 
 <font color="red">**Request**</font>: перейти к заявкам гостя, подтвердить или удалить бронь; результат отображается в приложении.
 
@@ -62,7 +62,7 @@
 
 <font color="red">**Check-Out**</font>: вывести устройство в статус выезда — сервисы становятся недоступны.
 
-![Room Status Check-In Status](/_images/client/client_9.png)
+![Room Status Check-In Status](/_images/client/client_9.png ':size=80%')
 
 <font color="red">**Check-In**</font>: заселение; укажите имя гостя и приветствие на экране. Список доступных приветствий настраивается в `Custom Setting` → `Welcome Words`.
 

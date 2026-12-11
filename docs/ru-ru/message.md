@@ -16,7 +16,7 @@
 
 ![Push Message - Email List](_images/message/17-4.png ':size=40%') ![Push Message - Email Detail](_images/message/17-5.png ':size=40%')
 
-![Push Message-Email-1 ](/_images/message/17-6.png)
+![Push Message-Email-1 ](/_images/message/17-6.png ':size=80%')
 
 <font color="red">**Client**</font>: выберите группу или конкретного абонента.
 
@@ -28,13 +28,13 @@
 
 > Введение
 
-![Push Message-Rolling Subtitle](/_images/message/17-3.png)
+![Push Message-Rolling Subtitle](/_images/message/17-3.png ':size=80%')
 
 Можно отправлять разные тексты для разных групп абонентов, с выбором цвета шрифта и фона.
 
 Нажмите `Add`, чтобы создать бегущую строку.
 
-![Push Message-Rolling Subtitle-Add](/_images/message/17-7.png)
+![Push Message-Rolling Subtitle-Add](/_images/message/17-7.png ':size=80%')
 
 <font color="red">**Content**</font>: текст сообщения.
 

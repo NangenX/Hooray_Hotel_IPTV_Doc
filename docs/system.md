@@ -99,7 +99,7 @@ The timeshift (time-shifted TV) fields are not shown on this page in the current
 
 > Introduction
 
-![Data Charts](_images/setting/charts_1.png ':size=80%')
+![Data Charts](_images/setting/charts_1.png ':size=50%')
 
 
 In `Data Charts`, administrators can view the operating statistics of the IPTV system, including:

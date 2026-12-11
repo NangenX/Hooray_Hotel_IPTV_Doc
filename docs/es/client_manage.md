@@ -10,13 +10,13 @@ En `Client Menu`, el administrador necesita configurar la información de equipo
 
 >Introducción
 
-![Categoría de Sala](_images/client/client_2.png)
+![Categoría de Sala](_images/client/client_2.png ':size=80%')
 
 En `Room Category`, el administrador necesita establecer el nombre de clasificación lógica. En la clasificación lógica de Hooray Hotel IPTV se utiliza para distinguir equipos pertenecientes a diferentes pisos o diferentes usos. Por ejemplo, si hay más de una pieza de equipo colocada en el 1er piso, entonces establezca el nombre de clasificación como L1, y así sucesivamente.
 
 Presione el botón `Add` para crear la `Room Category`
 
-![Categoría de Sala - Agregar](_images/client/client_3.png)
+![Categoría de Sala - Agregar](_images/client/client_3.png ':size=80%')
 
 1. <font color="red">**Group Name**</font>: En `Group Name`, el administrador establece el nombre de categoría lógica.
 
@@ -24,7 +24,7 @@ Presione el botón `Add` para crear la `Room Category`
 
 >Introducción
 
-![Información de Cliente](_images/client/client_4.png)
+![Información de Cliente](_images/client/client_4.png ':size=80%')
 
 En `Room Information`, esta página muestra todos los dispositivos actualmente en línea y fuera de línea. El administrador puede administrar el nombre del dispositivo y el estado del `WIFI hotspot status` (abandonado) a través de esta página. En la lista de dispositivos, puede ver la clasificación a la que pertenece el dispositivo, el número de habitación correspondiente y otra información de dispositivo, etc.
 
@@ -46,11 +46,11 @@ Presione el botón `Add` para crear la `Room Information`
 
 >Introducción
 
-![Estado de Cliente](_images/client/client_7.png)
+![Estado de Cliente](_images/client/client_7.png ':size=80%')
 
 En la página Estado de Cliente, el administrador puede operar el check-in y check-out del equipo correspondiente. En el equipo sin check-in, puede ver la información de los clientes que realizaron check-in anteriormente y sus registros de consumo. En los dispositivos con check-in, puede operar pedidos en línea, registros de consumo, editar información de huéspedes, ver registros de check-in anteriores y operaciones de check-out.
 
-![Estado de Cliente - Estado de Check-In](_images/client/client_8.png)
+![Estado de Cliente - Estado de Check-In](_images/client/client_8.png ':size=50%')
 
 <font color="red">**Request**</font>: Haga clic en el botón `Request`, se abrirá la página actual de operación de reserva del huésped. En la página, el administrador puede ver la reserva de la sala del huésped. El administrador puede confirmar o eliminar el pedido a través del botón de operación. Después de la operación correspondiente, el resultado se devolverá al huésped y se mostrará el estado en la aplicación del hotel.
 
@@ -62,7 +62,7 @@ En la página Estado de Cliente, el administrador puede operar el check-in y che
 
 <font color="red">**Check-Out**</font>: Después de hacer clic en el botón `Check-Out`, el dispositivo entra automáticamente en estado de Check-Out, en el cual todos los servicios no están disponibles.
 
-![Estado de Cliente - Estado de Check-In](_images/client/client_9.png)
+![Estado de Cliente - Estado de Check-In](_images/client/client_9.png ':size=80%')
 
 <font color="red">**Check-In**</font>: Haga clic en el botón `Check-In`, el administrador necesita rellenar el nombre del cliente que realiza check-in y el mensaje de bienvenida que se muestra en la pantalla grande. La lista de mensajes disponibles se configura en `Custom Setting` → `Welcome Words`.
 

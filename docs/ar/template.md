@@ -12,7 +12,7 @@
 
 > مقدمة
 
-![قائمة القوالب](_images/template/template_2.png ':size=80%')
+![قائمة القوالب](_images/template/template_2.png ':size=50%')
 
 <!-- 📷 لقطة شاشة قيد الإضافة: صفحة قائمة القوالب -->
 

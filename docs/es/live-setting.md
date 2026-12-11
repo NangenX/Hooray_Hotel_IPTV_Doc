@@ -90,7 +90,7 @@ En `Reproducción forzada en vivo`, los administradores pueden crear una tarea d
 
 ### Crear una tarea de reproducción forzada
 
-![Reproducción forzada en vivo - Crear](_images/program/forced_play_2.png ':size=80%')
+![Reproducción forzada en vivo - Crear](_images/program/forced_play_2.png ':size=50%')
 
 <!-- 📷 Captura pendiente: ventana de creación de tarea de reproducción forzada -->
 
@@ -106,7 +106,7 @@ Pulse el botón `Añadir` / `Crear tarea` para crear una nueva tarea de reproduc
 
 ### Supervisar el estado de la tarea
 
-![Reproducción forzada en vivo - Supervisión](_images/program/forced_play_3.png ':size=80%')
+![Reproducción forzada en vivo - Supervisión](_images/program/forced_play_3.png ':size=50%')
 
 <!-- 📷 Captura pendiente: supervisión de tareas/detalles del dispositivo -->
 

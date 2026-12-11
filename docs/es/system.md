@@ -97,7 +97,7 @@ En la versión actual, los campos de timeshift (TV con desplazamiento temporal) 
 
 > Introducción
 
-![Gráficos de datos](_images/setting/charts_1.png ':size=80%')
+![Gráficos de datos](_images/setting/charts_1.png ':size=50%')
 
 
 En `Gráficos de datos`, los administradores pueden ver las estadísticas de funcionamiento del sistema IPTV, incluyendo:

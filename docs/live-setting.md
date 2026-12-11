@@ -84,7 +84,7 @@ In `Forced Live Play`, administrators can create a forced live play task: all (o
 
 ### Create a Forced Play Task
 
-![Forced Live Play - Create](_images/program/forced_play_2.png ':size=80%')
+![Forced Live Play - Create](_images/program/forced_play_2.png ':size=50%')
 
 Press the `Add` / `Create Task` button to create a new forced play task. Only one task can be active at a time; creating a new task will cancel the previous active one.
 
@@ -98,7 +98,7 @@ Press the `Add` / `Create Task` button to create a new forced play task. Only on
 
 ### Monitor Task Status
 
-![Forced Live Play - Monitor](_images/program/forced_play_3.png ':size=80%')
+![Forced Live Play - Monitor](_images/program/forced_play_3.png ':size=50%')
 
 After the task is created, the management page shows the execution statistics of all target terminals in real time:
 

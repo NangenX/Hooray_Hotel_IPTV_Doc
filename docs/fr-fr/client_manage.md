@@ -10,13 +10,13 @@ Dans le `Client Menu`, l'administrateur configure les informations d'équipement
 
 > Introduction
 
-![Room Category](_images/client/client_2.png)
+![Room Category](_images/client/client_2.png ':size=80%')
 
 Créer des catégories logiques (par étage ou usage). Exemple : équipements du 1er étage → catégorie `L1`.
 
 Cliquez sur `Add` pour créer une catégorie.
 
-![Room Category - Add](_images/client/client_3.png)
+![Room Category - Add](_images/client/client_3.png ':size=80%')
 
 1. <font color="red">**Group Name**</font> : nom de la catégorie.
 
@@ -24,7 +24,7 @@ Cliquez sur `Add` pour créer une catégorie.
 
 > Introduction
 
-![Room Information](_images/client/client_4.png)
+![Room Information](_images/client/client_4.png ':size=80%')
 
 Page listant tous les terminaux en ligne/hors ligne. On peut gérer le nom du terminal et voir sa catégorie, le numéro de chambre et autres infos.
 
@@ -46,11 +46,11 @@ Cliquez sur `Add` pour créer une fiche terminal.
 
 > Introduction
 
-![Room Status](_images/client/client_7.png)
+![Room Status](_images/client/client_7.png ':size=80%')
 
 Permet d'enregistrer les arrivées/départs. Pour un appareil non check-in, on voit l'historique client/consommation. Pour un appareil check-in, on peut gérer commandes en ligne, consommations, infos invité, historiques et check-out.
 
-![Room Status Check-In Status](_images/client/client_8.png)
+![Room Status Check-In Status](_images/client/client_8.png ':size=50%')
 
 <font color="red">**Request**</font> : ouvre la page de réservation en cours pour valider ou supprimer la commande (retour d'état dans l'app hôtel).
 
@@ -62,7 +62,7 @@ Permet d'enregistrer les arrivées/départs. Pour un appareil non check-in, on v
 
 <font color="red">**Check-Out**</font> : met l'appareil en état départ (services indisponibles).
 
-![Room Status Check-In Status](_images/client/client_9.png)
+![Room Status Check-In Status](_images/client/client_9.png ':size=80%')
 
 <font color="red">**Check-In**</font> : enregistrer l'invité (nom et message de bienvenue affiché sur l'écran). La liste des messages disponibles se configure dans `Custom Setting` → `Welcome Words`.
 

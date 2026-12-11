@@ -8,7 +8,7 @@ En `Licencia`, los administradores gestionan la licencia del sistema IPTV. La li
 
 ## Estado de la licencia
 
-![Estado de la licencia](_images/license/license_2.png ':size=80%')
+![Estado de la licencia](_images/license/license_2.png ':size=50%')
 
 La página de licencia muestra la información actual de la licencia:
 
@@ -24,13 +24,13 @@ La página de licencia muestra la información actual de la licencia:
 
 ## Huella digital
 
-![Huella digital](_images/license/license_3.png ':size=80%')
+![Huella digital](_images/license/license_3.png ':size=50%')
 
 Pulse el botón `Download Machine Fingerprint JSON` para generar la huella digital del servidor actual y guardarla como archivo JSON. La huella es un identificador único del hardware del servidor; envíe el archivo al emisor de la licencia para que genere una licencia vinculada a este servidor.
 
 ## Cargar licencia
 
-![Cargar licencia](_images/license/license_4.png ':size=80%')
+![Cargar licencia](_images/license/license_4.png ':size=50%')
 
 Después de obtener el archivo de licencia del emisor:
 

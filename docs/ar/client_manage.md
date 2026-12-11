@@ -10,13 +10,13 @@
 
 >مقدمة
 
-![Room Category](_images/client/client_2.png)
+![Room Category](_images/client/client_2.png ':size=80%')
 
 في `Room Category`، يحتاج المسؤول إلى تعيين اسم التصنيف المنطقي، في نظام Hooray hotel IPTV يُستخدم التصنيف المنطقي لتمييز المعدات التي تنتمي إلى طوابق مختلفة أو استخدامات مختلفة، على سبيل المثال، إذا كان هناك أكثر من قطعة معدات موضوعة في الطابق الأول، فقم بتعيين اسم التصنيف كـ L1، وهكذا.
 
 اضغط على زر `Add` لإنشاء `Room Category`
 
-![Room Category - Add](_images/client/client_3.png)
+![Room Category - Add](_images/client/client_3.png ':size=80%')
 
 1. <font color="red">**Group Name**</font>: في `Group Name`، يقوم المسؤول بتعيين اسم الفئة المنطقية.
 
@@ -24,7 +24,7 @@
 
 >مقدمة
 
-![Room Information](_images/client/client_4.png)
+![Room Information](_images/client/client_4.png ':size=80%')
 
 في `Room Information`، تعرض هذه الصفحة جميع الأجهزة المتصلة وغير المتصلة حاليًا، يمكن للمسؤول إدارة اسم الجهاز و `WIFI hotspot status` (مهجور) من خلال هذه الصفحة، وفي قائمة الأجهزة، يمكنك عرض التصنيف الذي ينتمي إليه الجهاز ورقم الغرفة المقابل ومعلومات الجهاز الأخرى وما إلى ذلك.
 
@@ -46,11 +46,11 @@
 
 >مقدمة
 
-![Room Status](_images/client/client_7.png)
+![Room Status](_images/client/client_7.png ':size=80%')
 
 في صفحة `Room Status`، يمكن للمسؤول إجراء عمليات تسجيل الدخول والخروج للمعدات المقابلة، ويمكن للمعدات غير المسجلة الدخول عرض معلومات العملاء المسجلين مسبقًا وسجلات استهلاكهم. يمكن للأجهزة المسجلة الدخول إجراء عمليات الطلبات عبر الإنترنت، وسجلات الاستهلاك، وتحرير معلومات الضيف، وعرض سجلات تسجيل الدخول السابقة وعمليات تسجيل الخروج.
 
-![Room Status Check-In Status](_images/client/client_8.png)
+![Room Status Check-In Status](_images/client/client_8.png ':size=50%')
 
 <font color="red">**Request**</font> انقر على زر `request`، وسينتقل إلى صفحة عملية الحجز الحالية للضيف، في الصفحة، يمكن للمسؤول عرض حجز الضيف للغرفة، ويقوم المسؤول من خلال زر العملية بتأكيد الطلب أو حذف الطلب. بعد العملية المقابلة، سيتم إرجاع النتيجة إلى الضيف وعرض حالة تطبيق الفندق.
 
@@ -62,7 +62,7 @@
 
 <font color="red">**Check-Out**</font> بعد النقر على زر `Check-Out`، يدخل الجهاز تلقائيًا إلى حالة تسجيل الخروج، حيث تكون جميع الخدمات غير متاحة.
 
-![Room Status Check-In Status](_images/client/client_9.png)
+![Room Status Check-In Status](_images/client/client_9.png ':size=80%')
 
 <font color="red">**Check-In**</font> انقر على زر `Check-In`، يحتاج المسؤول إلى ملء اسم عميل تسجيل الدخول ورسالة الترحيب المعروضة على الشاشة الكبيرة. تُضبط قائمة الرسائل المتاحة في `Custom Setting` → `Welcome Words`.
 

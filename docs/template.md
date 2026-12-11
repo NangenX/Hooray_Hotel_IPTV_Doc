@@ -10,7 +10,7 @@ In `Template`, administrators can create and manage TV interface templates. Temp
 
 > Introduction
 
-![Template List](_images/template/template_2.png ':size=80%')
+![Template List](_images/template/template_2.png ':size=50%')
 
 In `Template List`, administrators can view, create, edit, and delete templates.
 

@@ -16,7 +16,7 @@
 
 ![Push Message - Email List](_images/message/17-4.png ':size=40%') ![Push Message - Email Detail](_images/message/17-5.png ':size=40%')
 
-![Push Message-Email-1 ](_images/message/17-6.png)
+![Push Message-Email-1 ](_images/message/17-6.png ':size=80%')
 
 <font color="red">**Client**</font>: في `Client`، حدد مجموعة أو حدد مشتركًا لإرسال رسالة بريد إلكتروني.
 
@@ -28,13 +28,13 @@
 
 >مقدمة
 
-![Push Message-Rolling Subtitle](_images/message/17-3.png)
+![Push Message-Rolling Subtitle](_images/message/17-3.png ':size=80%')
 
 في نظام IPTV، يمكن للمسؤول إرسال محتويات مختلفة من الترجمات المتحركة لمجموعات المشتركين المختلفة، ويمكن تعيين الترجمات المتحركة بلون الخط ولون الخلفية.
 
 اضغط على زر `Add` لإنشاء `Rolling Subtitles`
 
-![Push Message-Rolling Subtitle-Add](_images/message/17-7.png)
+![Push Message-Rolling Subtitle-Add](_images/message/17-7.png ':size=80%')
 
 <font color="red">**Content**</font>: أدخل المحتوى المراد إرساله في `Content`
 

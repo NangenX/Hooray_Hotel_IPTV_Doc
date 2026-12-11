@@ -12,7 +12,7 @@ En `Plantillas`, los administradores pueden crear y gestionar plantillas de inte
 
 > Introducción
 
-![Lista de plantillas](_images/template/template_2.png ':size=80%')
+![Lista de plantillas](_images/template/template_2.png ':size=50%')
 
 <!-- 📷 Captura pendiente: página Lista de plantillas -->
 

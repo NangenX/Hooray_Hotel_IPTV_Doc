@@ -16,7 +16,7 @@ Press `Add` button to create the `Email Message`
 
 ![Push Message - Email List](_images/message/17-4.png ':size=40%') ![Push Message - Email Detail](_images/message/17-5.png ':size=40%')
 
-![Push Message-Email-1 ](_images/message/17-6.png)
+![Push Message-Email-1 ](_images/message/17-6.png ':size=80%')
 
 <font color="red">**Client**</font>: In `Client`, select a group or specify a subscriber to send email message.
 
@@ -28,13 +28,13 @@ Press `Add` button to create the `Email Message`
 
 >Introduction
 
-![Push Message-Rolling Subtitle](_images/message/17-3.png)
+![Push Message-Rolling Subtitle](_images/message/17-3.png ':size=80%')
 
 In IPTV system, the administrator can send different contents of rolling subtitles for different Subscriber groups, and the rolling subtitles can be set with font color and background color.
 
 Press `Add` button to create the `Rolling Subtitles`
 
-![Push Message-Rolling Subtitle-Add](_images/message/17-7.png)
+![Push Message-Rolling Subtitle-Add](_images/message/17-7.png ':size=80%')
 
 <font color="red">**Content**</font>:Enter the content to be sent in `Content`
 
