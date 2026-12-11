@@ -72,8 +72,6 @@ Permet d'enregistrer les arrivées/départs. Pour un appareil non check-in, on v
 
 ![Gestion des appareils](_images/client/client_10.png ':size=80%')
 
-<!-- 📷 Capture à compléter : vue de gestion des appareils dans Informations client -->
-
 Dans `Informations client`, la liste des appareils est enrichie de capacités de gestion à distance. Lorsqu'un décodeur signale son état, l'administrateur peut opérer l'appareil à distance sans entrer dans la chambre, ce qui réduit considérablement le coût de maintenance informatique.
 
 ### Télémétrie de l'appareil
@@ -84,40 +82,39 @@ La liste des appareils affiche la télémétrie en temps réel signalée par cha
 
 ![Détail de l'appareil](_images/client/client_11.png ':size=80%')
 
-<!-- 📷 Capture à compléter : fenêtre de détail de l'appareil -->
+Cliquez sur le bouton `Detail` d'un appareil pour ouvrir la fenêtre de détail. Les informations sont regroupées pour une lecture rapide :
 
-Cliquez sur le bouton `Détail` de l'appareil pour ouvrir le dialogue de détail, où les informations sont regroupées pour une consultation facile :
-
-- **Informations sur l'appareil** : adresse MAC, IP, nom de la chambre, catégorie de la chambre, modèle de l'appareil, etc.
-- **Fonctions prises en charge** : les fonctions à distance prises en charge par l'appareil (ex. nettoyage à distance, récupération de journaux, rapport d'état).
-- **Historique des commandes** : les dernières instructions de l'appareil (jusqu'à 10 enregistrements), avec leur état et leur résultat.
-- **Voir le journal** : ouvrir le journal de l'appareil dans un dialogue indépendant.
+- **Informations de l'appareil** : nom de chambre, adresse MAC, adresse IP, version de l'APK et modèle.
+- **État** : appareil en ligne ou non, dernière connexion et dernière commande.
+- **Historique des commandes** : les 10 dernières commandes avec leur état et leur heure. Une commande ayant renvoyé un journal affiche le bouton `View Log`.
+- **View Log** : ouvre le journal dans une fenêtre séparée, sans agrandir la fenêtre de détail.
+- **CPU / mémoire** : jauges avec l'utilisation remontée par l'appareil.
 
 ### Commandes de l'appareil
 
-L'administrateur peut envoyer à distance les commandes suivantes à un appareil :
+Le bouton de commande de chaque ligne permet de piloter l'appareil sans entrer dans la chambre :
 
 | Commande | Description |
 |---|---|
-| **reboot** | Redémarrer le décodeur à distance. |
-| **clear_guest_data** | Effacer les données client des applications tierces sur l'appareil (ex. état de connexion et cache de Netflix/YouTube). Les paquets à nettoyer sont contrôlés par la liste blanche de nettoyage au départ configurée dans la page `Informations client` (voir `Liste blanche de nettoyage au départ`). |
-| **get_telemetry** | Demander à l'appareil de signaler immédiatement son état de fonctionnement actuel (utilisation CPU/mémoire). |
-| **get_logs** | Demander à l'appareil de renvoyer son texte de journal (jusqu'à 100 Ko). Le contenu renvoyé peut être consulté dans l'historique des commandes. |
+| **reboot** | Redémarre l'appareil à distance. |
+| **clear_guest_data** | Efface les données client des applications tierces (session et cache Netflix/YouTube, etc.). Les paquets nettoyés sont définis par la liste blanche de nettoyage au départ dans `Client Information`. |
+| **get_telemetry** | Demande à l'appareil de remonter immédiatement son état (CPU/mémoire). |
+| **get_logs** | Demande le journal de l'appareil (jusqu'à 100 Ko). Le contenu se consulte avec `View Log` dans l'historique. |
 
-> **Remarque** : chaque opération n'est disponible que sur les appareils qui prennent en charge la fonction correspondante.
+**État des commandes** : `Pending` (en file, pas encore prise) -> `Sent` (envoyée) -> `Success` ou `Failed`. Une commande jamais prise passe en `Expired`.
+
+> **Remarque** : les boutons des fonctions non déclarées par l'appareil sont désactivés ; `reboot` reste toujours disponible. Les fonctions sont déclarées par l'appareil lui-même : un appareil qui ne les a jamais remontées ne permet que `reboot`.
+
+> **Remarque** : le check-in d'une chambre annule ses commandes en attente, afin qu'une opération préparée pour le client précédent ne s'exécute pas sur le nouveau.
 
 ### Nettoyage manuel groupé
 
 ![Nettoyage manuel groupé](_images/client/client_12.png ':size=80%')
 
-<!-- 📷 Capture à compléter : entrée de nettoyage manuel groupé -->
-
-Sur la liste des appareils, l'administrateur peut sélectionner plusieurs appareils et effectuer un **nettoyage manuel groupé** (`clear_guest_data`), généralement utilisé avant l'arrivée d'un nouveau client pour protéger la confidentialité du client précédent.
+Sur la liste des appareils, l'administrateur peut sélectionner plusieurs appareils et effectuer un **nettoyage manuel groupé** (`clear_guest_data`), généralement utilisé avant l'arrivée d'un nouveau client pour protéger la confidentialité du client précédent. Une fois la commande envoyée, le résultat de chaque appareil s'affiche dans une fenêtre séparée.
 
 ### Liste blanche de nettoyage au départ
 
 ![Liste blanche de nettoyage au départ](_images/client/client_13.png ':size=80%')
-
-<!-- 📷 Capture à compléter : fenêtre de liste blanche de nettoyage au départ -->
 
 La liste blanche de nettoyage au départ est configurée dans la page `Informations client` : appuyez sur le bouton `Liste blanche` pour ouvrir le dialogue et saisissez les noms de paquets des applications tierces à nettoyer (séparés par des virgules, ex. `com.netflix.ninja,com.google.android.youtube`). Lorsqu'un client part (ou qu'une commande de nettoyage est déclenchée), le terminal efface localement les données de ces paquets. Laissez vide pour désactiver le nettoyage automatique au départ.

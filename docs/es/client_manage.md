@@ -42,7 +42,6 @@ Presione el botón `Add` para crear la `Client information`
 
 <font color="red">**WiFi**</font>: En `WiFi`, el administrador puede ENCENDER y APAGAR la función de punto de acceso del dispositivo, y puede establecer el nombre y contraseña del WiFi de la función de punto de acceso. Debido a la protección de Google para Android, esta función ya no se puede habilitar.
 
-
 ## Estado de Cliente
 
 >Introducción
@@ -73,8 +72,6 @@ En la página Estado de Cliente, el administrador puede operar el check-in y che
 
 ![Gestión de dispositivos](_images/client/client_10.png ':size=80%')
 
-<!-- 📷 Captura pendiente: vista de gestión de dispositivos en Información del cliente -->
-
 En `Información del cliente`, la lista de dispositivos incorpora capacidades de gestión de dispositivos. Cuando un decodificador informa su estado, el administrador puede operar el dispositivo de forma remota sin entrar en la habitación, lo que reduce en gran medida el coste de mantenimiento informático.
 
 ### Telemetría del dispositivo
@@ -85,40 +82,39 @@ La lista de dispositivos muestra la telemetría en tiempo real reportada por cad
 
 ![Detalle del dispositivo](_images/client/client_11.png ':size=80%')
 
-<!-- 📷 Captura pendiente: ventana de detalle del dispositivo -->
+Pulse el botón `Detail` de un dispositivo para abrir el diálogo de detalle. La información está agrupada para revisarla rápido:
 
-Haga clic en el botón `Detalle` del dispositivo para abrir el diálogo de detalle, donde la información se agrupa para facilitar su consulta:
-
-- **Información del dispositivo**: dirección MAC, IP, nombre de habitación, categoría de habitación, modelo del dispositivo, etc.
-- **Funciones compatibles**: las funciones remotas compatibles con el dispositivo (p. ej. limpieza remota, recuperación de registros, informe de estado).
-- **Historial de comandos**: las últimas instrucciones del dispositivo (hasta 10 registros), con su estado y resultado.
-- **Ver registro**: abrir el registro del dispositivo en un diálogo independiente.
+- **Información del dispositivo**: nombre de habitación, MAC, dirección IP, versión de la APK y modelo del equipo.
+- **Estado**: si el equipo está en línea, la última conexión y el último comando.
+- **Historial de comandos**: los últimos 10 comandos con su estado y hora. Los comandos que devolvieron un registro muestran el botón `View Log`.
+- **View Log**: abre el texto del registro en un diálogo aparte, sin alargar el diálogo de detalle.
+- **CPU / memoria**: indicadores con el uso reportado por el equipo.
 
 ### Comandos del dispositivo
 
-El administrador puede enviar de forma remota los siguientes comandos a un dispositivo:
+Con el botón de comando de cada fila, el administrador puede controlar el equipo sin entrar en la habitación:
 
 | Comando | Descripción |
 |---|---|
-| **reboot** | Reiniciar el decodificador de forma remota. |
-| **clear_guest_data** | Borrar los datos de huésped de las aplicaciones de terceros del dispositivo (p. ej. estado de inicio de sesión y caché de Netflix/YouTube). Los paquetes a limpiar se controlan mediante la lista blanca de limpieza al hacer check-out configurada en la página `Información del cliente` (véase `Lista blanca de limpieza al check-out`). |
-| **get_telemetry** | Pedir al dispositivo que informe inmediatamente su estado de funcionamiento actual (uso de CPU/memoria). |
-| **get_logs** | Pedir al dispositivo que devuelva su texto de registro (hasta 100KB). El contenido devuelto puede consultarse en el historial de comandos. |
+| **reboot** | Reinicia el equipo de forma remota. |
+| **clear_guest_data** | Borra los datos del huésped en apps de terceros (sesión y caché de Netflix/YouTube, etc.). Los paquetes a limpiar los define la lista blanca de limpieza al check-out en `Client Information`. |
+| **get_telemetry** | Pide al equipo que informe ahora mismo su estado de ejecución (uso de CPU/memoria). |
+| **get_logs** | Pide al equipo el texto de su registro (hasta 100 KB). El contenido se consulta con `View Log` en el historial. |
 
-> **Nota**: cada operación solo está disponible en los dispositivos que admiten la función correspondiente.
+**Estado del comando**: `Pending` (en cola, aún no recogido) -> `Sent` (entregado) -> `Success` o `Failed`. Un comando que nunca se recoge pasa a `Expired`.
+
+> **Nota**: los botones de funciones que el equipo no ha declarado aparecen deshabilitados; `reboot` siempre está disponible. Las funciones declaradas las reporta el propio equipo, por lo que un equipo que nunca las reportó solo permite `reboot`.
+
+> **Nota**: al hacer check-in de una habitación se cancelan sus comandos pendientes, para que una operación preparada para el huésped anterior no se ejecute sobre el nuevo.
 
 ### Limpieza masiva manual
 
 ![Limpieza masiva manual](_images/client/client_12.png ':size=80%')
 
-<!-- 📷 Captura pendiente: entrada de limpieza masiva manual -->
-
-En la lista de dispositivos, el administrador puede seleccionar varios dispositivos y realizar una **limpieza masiva manual** (`clear_guest_data`), que se suele utilizar antes de que un nuevo huésped se registre para proteger la privacidad del huésped anterior.
+En la lista de dispositivos, el administrador puede seleccionar varios dispositivos y realizar una **limpieza masiva manual** (`clear_guest_data`), que se suele utilizar antes de que un nuevo huésped se registre para proteger la privacidad del huésped anterior. Tras enviar el comando, el resultado de cada dispositivo se muestra en un diálogo aparte.
 
 ### Lista blanca de limpieza al check-out
 
 ![Lista blanca de limpieza al check-out](_images/client/client_13.png ':size=80%')
-
-<!-- 📷 Captura pendiente: ventana de lista blanca de limpieza al check-out -->
 
 La lista blanca de limpieza al check-out se configura en la página `Información del cliente`: pulse el botón `Lista blanca` para abrir el diálogo e introduzca los nombres de paquete de las aplicaciones de terceros a limpiar (separados por comas, p. ej. `com.netflix.ninja,com.google.android.youtube`). Cuando un huésped hace check-out (o se activa un comando de limpieza), el terminal borrará los datos de estos paquetes localmente. Déjelo vacío para desactivar la limpieza automática al check-out.

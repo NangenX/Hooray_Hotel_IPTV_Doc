@@ -83,31 +83,36 @@ The device list shows the real-time telemetry reported by each set-top box, incl
 
 ![Device Detail](_images/client/client_11.png ':size=80%')
 
-Click the device `Detail` button to open the device detail dialog, where the information is grouped for easy viewing:
+Click the device `Detail` button to open the device detail dialog. The information is grouped so that the administrator can read it quickly:
 
-- **Device information**: MAC address, IP, room name, room category, device model, etc.
-- **Supported functions**: the remote functions supported by the device (e.g. remote cleaning, log retrieval, status reporting).
-- **Command history**: the latest instructions of the device (up to 10 records), with their status and results.
-- **View Log**: open the device log in an independent dialog.
+- **Device information**: room name, MAC address, IP address, APK version and device model.
+- **Status**: whether the box is online, the last online time and the last command.
+- **Command history**: the latest 10 commands with their status and time. A command that returned a log shows a `View Log` button.
+- **View Log**: opens the returned log text in a separate dialog, so the detail dialog keeps its height.
+- **CPU / memory**: gauges with the usage reported by the box.
 
 ### Device Commands
 
-The administrator can remotely send the following commands to a device:
+With the command button on a device row, the administrator can control the box without entering the guest room:
 
 | Command | Description |
 |---|---|
 | **reboot** | Remotely restart the set-top box. |
 | **clear_guest_data** | Clear the guest data of third-party apps on the device (e.g. Netflix/YouTube login state and cache). The packages to be cleaned are controlled by the check-out cleaning whitelist configured on the `Client Information` page (see `Check-Out Cleaning Whitelist`). |
 | **get_telemetry** | Ask the device to immediately report its current running status (CPU/memory usage). |
-| **get_logs** | Ask the device to return its log text (up to 100KB). The returned content can be viewed in the command history. |
+| **get_logs** | Ask the device to return its log text (up to 100KB). The returned content can be viewed with `View Log` in the command history. |
 
-> **Note**: each operation is only available on devices that support the corresponding function.
+**Command status**: `Pending` (queued, not yet picked up by the box) -> `Sent` (delivered) -> `Success` or `Failed`. A command that is never picked up becomes `Expired`.
+
+> **Note**: the buttons for functions the box has not declared are disabled; `reboot` is always available. The declared functions are reported by the box itself, so a box that never reported them shows only `reboot` as usable.
+
+> **Note**: checking a room in cancels the pending commands of that room, so an operation prepared for the previous guest is not executed for the new one.
 
 ### Manual Batch Cleaning
 
 ![Manual Batch Clean](_images/client/client_12.png ':size=80%')
 
-On the device list, the administrator can select multiple devices and perform **manual batch cleaning** (`clear_guest_data`), which is usually used before a new guest checks in to protect the privacy of the previous guest.
+On the device list, the administrator can select multiple devices and perform **manual batch cleaning** (`clear_guest_data`), which is usually used before a new guest checks in to protect the privacy of the previous guest. After the command is sent, the result of each device is listed in a separate dialog.
 
 ### Check-Out Cleaning Whitelist
 
