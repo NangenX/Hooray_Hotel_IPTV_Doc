@@ -2,7 +2,7 @@
 
 >Introduction
 
-![Program Menu](_images/program/program_1.png ':size=40%')
+![Program Menu](_images/program/program_1.png ':size=25%')
 
 The program menu allows administrators to create, modify, and delete `Live` and `VOD` settings.
 

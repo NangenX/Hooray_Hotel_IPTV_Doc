@@ -2,7 +2,7 @@
 
 >مقدمة
 
-![Video On Demand Menu](_images/program/program_6.png ':size=40%')
+![Video On Demand Menu](_images/program/program_6.png ':size=25%')
 
 يسمح `Video On Demand` للمسؤولين بإنشاء وتعديل وحذف إعدادات `VOD Type` و `VOD Movie` و `Video Upload`.
 

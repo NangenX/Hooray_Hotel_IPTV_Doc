@@ -2,7 +2,7 @@
 
 >Introduction
 
-![Advertisement](_images/ads/ads_1.png ':size=40%') 
+![Advertisement](_images/ads/ads_1.png ':size=25%') 
 
 In the advertisement, administrators can publish information and advertisements for room devices.
 

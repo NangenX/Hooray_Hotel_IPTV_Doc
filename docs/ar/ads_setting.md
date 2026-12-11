@@ -2,7 +2,7 @@
 
 >مقدمة
 
-![Advertisement](_images/ads/ads_1.png ':size=40%') 
+![Advertisement](_images/ads/ads_1.png ':size=25%') 
 
 في `Advertisement`، يمكن للمسؤولين نشر المعلومات والإعلانات لأجهزة الغرف.
 

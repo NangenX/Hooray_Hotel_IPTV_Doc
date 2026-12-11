@@ -2,7 +2,7 @@
 
 >Introducción
 
-![Menú de Programa](_images/program/program_1.png ':size=40%')
+![Menú de Programa](_images/program/program_1.png ':size=25%')
 
 El menú de programas permite a los administradores crear, modificar y eliminar configuraciones de `Live` y `VOD`.
 

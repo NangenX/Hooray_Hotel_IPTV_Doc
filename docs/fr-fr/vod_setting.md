@@ -2,7 +2,7 @@
 
 > Introduction
 
-![Video On Demand Menu](_images/program/program_6.png ':size=40%')
+![Video On Demand Menu](_images/program/program_6.png ':size=25%')
 
 Le module `Video On Demand` permet de gérer les `VOD Type`, `VOD Movie` et `Video Upload`.
 

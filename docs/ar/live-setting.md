@@ -2,7 +2,7 @@
 
 >مقدمة
 
-![Program Menu](_images/program/program_1.png ':size=40%')
+![Program Menu](_images/program/program_1.png ':size=25%')
 
 تسمح قائمة البرنامج للمسؤولين بإنشاء وتعديل وحذف إعدادات `Live` و `VOD`.
 

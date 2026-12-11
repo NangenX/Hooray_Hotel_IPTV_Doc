@@ -2,7 +2,7 @@
 
 > Введение
 
-![Program Menu](/_images/program/program_1.png ':size=40%')
+![Program Menu](/_images/program/program_1.png ':size=25%')
 
 Здесь настраиваются разделы `Live` и `VOD`.
 

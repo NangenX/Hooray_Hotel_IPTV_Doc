@@ -2,7 +2,7 @@
 
 >Introducción
 
-![Video On Demand Menu](_images/program/program_6.png ':size=40%')
+![Video On Demand Menu](_images/program/program_6.png ':size=25%')
 
 El menú de "Video On Demand" permite a los administradores crear, modificar y eliminar las configuraciones de `VOD Type`, `VOD Movie` y `Video Upload`.
 

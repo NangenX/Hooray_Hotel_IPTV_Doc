@@ -2,7 +2,7 @@
 
 > Introduction
 
-![Program Menu](_images/program/program_1.png ':size=40%')
+![Program Menu](_images/program/program_1.png ':size=25%')
 
 Le menu Program permet de créer, modifier et supprimer les réglages `Live` et `VOD`.
 

@@ -2,7 +2,7 @@
 
 > Введение
 
-![Advertisement](_images/ads/ads_1.png ':size=40%')
+![Advertisement](_images/ads/ads_1.png ':size=25%')
 
 Здесь администраторы публикуют информацию и объявления для устройств в номерах.
 

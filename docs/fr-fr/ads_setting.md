@@ -2,7 +2,7 @@
 
 > Introduction
 
-![Advertisement](_images/ads/ads_1.png ':size=40%')
+![Advertisement](_images/ads/ads_1.png ':size=25%')
 
 Dans le module Publicités, l'administrateur publie des informations et campagnes à destination des équipements en chambre.
 

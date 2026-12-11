@@ -2,7 +2,7 @@
 
 >Introduction
 
-![Advertisement](_images/ads/ads_1.png ':size=40%')
+![Advertisement](_images/ads/ads_1.png ':size=25%')
 
 En la sección de publicidad, los administradores pueden publicar información y anuncios para los dispositivos en las habitaciones.
 

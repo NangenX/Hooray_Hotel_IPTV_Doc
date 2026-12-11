@@ -2,7 +2,7 @@
 
 > Введение
 
-![Video On Demand Menu](/_images/program/program_6.png ':size=40%')
+![Video On Demand Menu](/_images/program/program_6.png ':size=25%')
 
 Меню VOD позволяет создавать, изменять и удалять `VOD Type`, `VOD Movie` и `Video Upload`.
 
